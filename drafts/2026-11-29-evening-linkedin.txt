@@ -1,0 +1,15 @@
+2,915 GitHub stars in 12 days. What is sybil-solutions/inference-optimisation-skill?
+
+Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization
+
+Language: Python. Licence: MIT. Created 12 days ago.
+
+Takeaway: Stars show popularity, not quality. Read the licence and the code before you rely on it.
+
+Would you run it? What would you check first?
+
+Source: https://github.com/sybil-solutions/inference-optimisation-skill
+
+AI Daily Brief · Open-source spotlight · AI-assisted, source-checked.
+
+#AI #OpenSource #GitHub

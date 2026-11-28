@@ -1,0 +1,13 @@
+A copied list has mixed formats, odd spacing and duplicates.
+
+Cleaning by hand is slow and easy to get wrong; checking is quicker.
+
+Inside: the steps, a copy-and-paste prompt and what to check before you use the result.
+
+Swipe through the document for the full card.
+
+What task would you like a prompt for next?
+
+AI Daily Brief · AI at work · AI-assisted, source-checked.
+
+#AI #AIatWork #Productivity

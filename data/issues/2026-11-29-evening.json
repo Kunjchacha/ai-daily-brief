@@ -1,0 +1,48 @@
+{
+ "date": "2026-11-29",
+ "edition": "evening",
+ "key": "2026-11-29-evening",
+ "format": "repo",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "sybil-solutions/inference-optimisation-skill",
+   "hook": "2,915 GitHub stars in 12 days. What is sybil-solutions/inference-optimisation-skill?",
+   "points": [
+    "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+    "Language: Python. Licence: MIT. Created 12 days ago."
+   ],
+   "takeaway": "Stars show popularity, not quality. Read the licence and the code before you rely on it.",
+   "ask": "Would you run it? What would you check first?",
+   "summary": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization Language: Python. Licence: MIT. Created 12 days ago.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "GitHub",
+   "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+   "evidence_quote": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+   "kind": "listing",
+   "mode": "data",
+   "published": "2026-11-16T18:40:04Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "licence stated (MIT)",
+    "created 12 days ago, 2,915 stars",
+    "not featured before",
+    "description is the owner's own text, plain and not spam-listed"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot evening, 20:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-11-28T19:04:05.121875+00:00"
+}

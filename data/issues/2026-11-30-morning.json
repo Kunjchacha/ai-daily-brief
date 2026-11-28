@@ -1,0 +1,64 @@
+{
+ "date": "2026-11-30",
+ "edition": "morning",
+ "key": "2026-11-30-morning",
+ "format": "workflow",
+ "status": "ready_for_review",
+ "mode": "curated",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "Clean a messy list into a tidy table",
+   "hook": "A copied list has mixed formats, odd spacing and duplicates.",
+   "points": [
+    "Cleaning by hand is slow and easy to get wrong; checking is quicker.",
+    "Inside: the steps, a copy-and-paste prompt and what to check before you use the result."
+   ],
+   "takeaway": "",
+   "ask": "What task would you like a prompt for next?",
+   "summary": "Cleaning by hand is slow and easy to get wrong; checking is quicker. Inside: the steps, a copy-and-paste prompt and what to check before you use the result.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "",
+   "url": "",
+   "evidence_quote": "",
+   "kind": "how-to",
+   "mode": "curated",
+   "published": null,
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": "messy-data",
+   "take": "",
+   "checks": [
+    "written and reviewed in this project: a prompt template, no claims about any product",
+    "includes the reminder not to paste customer or company data"
+   ],
+   "bank": {
+    "id": "messy-data",
+    "title": "Clean a messy list into a tidy table",
+    "hook": "A copied list has mixed formats, odd spacing and duplicates.",
+    "problem": "Cleaning by hand is slow and easy to get wrong; checking is quicker.",
+    "steps": [
+     "Use a small sample with no personal or customer data.",
+     "Say the columns you want and how to treat blanks and duplicates.",
+     "Count the rows before and after."
+    ],
+    "prompt": "Turn this list into a table with columns Name, Date (DD/MM/YYYY), Amount (GBP). Keep every row. If a value is missing write 'blank'. List any rows you were unsure about at the end: [paste sample]",
+    "checks": [
+     "The row count is the same, or you can explain the difference.",
+     "The 'unsure' rows were checked by you."
+    ],
+    "mistake": "Letting the AI quietly drop rows.",
+    "privacy": "Do not paste customer or company data into an AI tool."
+   }
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-11-28T19:04:05.121875+00:00"
+}
