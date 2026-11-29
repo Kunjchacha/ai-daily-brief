@@ -1,0 +1,48 @@
+{
+ "date": "2026-11-30",
+ "edition": "evening",
+ "key": "2026-11-30-evening",
+ "format": "repo",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "alesha-pro/llm.asm",
+   "hook": "3,572 GitHub stars in 4 days. What is alesha-pro/llm.asm?",
+   "points": [
+    "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+    "Language: Assembly. Licence: MIT. Created 4 days ago."
+   ],
+   "takeaway": "Stars show popularity, not quality. Read the licence and the code before you rely on it.",
+   "ask": "Would you run it? What would you check first?",
+   "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. Language: Assembly. Licence: MIT. Created 4 days ago.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "GitHub",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "evidence_quote": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+   "kind": "listing",
+   "mode": "data",
+   "published": "2026-11-25T07:28:51Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "licence stated (MIT)",
+    "created 4 days ago, 3,572 stars",
+    "not featured before",
+    "description is the owner's own text, plain and not spam-listed"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot evening, 20:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-11-29T18:50:01.918940+00:00"
+}

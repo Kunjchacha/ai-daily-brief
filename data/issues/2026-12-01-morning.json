@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-01",
+ "edition": "morning",
+ "key": "2026-12-01-morning",
+ "format": "chart",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "Licences of the 40 models trending on Hugging Face",
+   "hook": "50% of the 40 models trending on Hugging Face right now use the Apache-2.0 licence.",
+   "points": [
+    "A licence decides what you may do with a model. Check it before you build on one."
+   ],
+   "takeaway": "",
+   "ask": "What would you like us to chart next?",
+   "summary": "A licence decides what you may do with a model. Check it before you build on one.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/models?sort=trending",
+   "evidence_quote": "",
+   "kind": "data",
+   "mode": "data",
+   "published": null,
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": "chart-licences",
+   "take": "",
+   "checks": [
+    "every number comes straight from the Hugging Face API: Source: Hugging Face API, fetched 30 Nov 2026, 00:20 IST.",
+    "the headline is a template filled with those numbers, not written by an AI",
+    "the chart says what it does not show"
+   ],
+   "slides": [
+    {
+     "kicker": "Chart",
+     "title": "Licences of the 40 models trending on Hugging Face",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 440\" width=\"900\" height=\"440\" font-family=\"Helvetica Neue,Helvetica,Arial,sans-serif\"><circle cx=\"210\" cy=\"210\" r=\"150\" fill=\"none\" stroke=\"#FBBF24\" stroke-width=\"62\" stroke-dasharray=\"471.24 942.48\" stroke-dashoffset=\"-0.00\" transform=\"rotate(-90 210 210)\"/><circle cx=\"210\" cy=\"210\" r=\"150\" fill=\"none\" stroke=\"#38BDF8\" stroke-width=\"62\" stroke-dasharray=\"282.74 942.48\" stroke-dashoffset=\"-471.24\" transform=\"rotate(-90 210 210)\"/><circle cx=\"210\" cy=\"210\" r=\"150\" fill=\"none\" stroke=\"#34D399\" stroke-width=\"62\" stroke-dasharray=\"141.37 942.48\" stroke-dashoffset=\"-753.98\" transform=\"rotate(-90 210 210)\"/><circle cx=\"210\" cy=\"210\" r=\"150\" fill=\"none\" stroke=\"#F472B6\" stroke-width=\"62\" stroke-dasharray=\"23.56 942.48\" stroke-dashoffset=\"-895.35\" transform=\"rotate(-90 210 210)\"/><circle cx=\"210\" cy=\"210\" r=\"150\" fill=\"none\" stroke=\"#A78BFA\" stroke-width=\"62\" stroke-dasharray=\"23.56 942.48\" stroke-dashoffset=\"-918.92\" transform=\"rotate(-90 210 210)\"/><rect x=\"470\" y=\"36\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"516\" y=\"60\" font-size=\"30\" fill=\"#E2E8F0\">Apache-2.0  <tspan font-weight=\"700\">50%</tspan></text><rect x=\"470\" y=\"94\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#38BDF8\"/><text x=\"516\" y=\"118\" font-size=\"30\" fill=\"#E2E8F0\">Custom or other  <tspan font-weight=\"700\">30%</tspan></text><rect x=\"470\" y=\"152\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#34D399\"/><text x=\"516\" y=\"176\" font-size=\"30\" fill=\"#E2E8F0\">MIT  <tspan font-weight=\"700\">15%</tspan></text><rect x=\"470\" y=\"210\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#F472B6\"/><text x=\"516\" y=\"234\" font-size=\"30\" fill=\"#E2E8F0\">Not stated  <tspan font-weight=\"700\">2%</tspan></text><rect x=\"470\" y=\"268\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#A78BFA\"/><text x=\"516\" y=\"292\" font-size=\"30\" fill=\"#E2E8F0\">CC-BY-4.0  <tspan font-weight=\"700\">2%</tspan></text></svg>"
+    },
+    {
+     "kicker": "How to read it",
+     "title": "What it shows, and what it does not",
+     "compare": true,
+     "left": {
+      "head": "Shows",
+      "items": [
+       "The licence tag on each of the 40 models on the trending list",
+       "'Not stated' where the model has no licence tag"
+      ]
+     },
+     "right": {
+      "head": "Does not show",
+      "items": [
+       "What a licence allows: always read the licence itself",
+       "Models outside the trending list"
+      ]
+     }
+    }
+   ],
+   "source_note": "Source: Hugging Face API, fetched 30 Nov 2026, 00:20 IST."
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-11-29T18:50:01.918940+00:00"
+}

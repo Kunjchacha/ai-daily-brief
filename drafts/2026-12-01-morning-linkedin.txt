@@ -1,0 +1,13 @@
+50% of the 40 models trending on Hugging Face right now use the Apache-2.0 licence.
+
+A licence decides what you may do with a model. Check it before you build on one.
+
+Swipe for the chart and how to read it.
+
+What would you like us to chart next?
+
+Source: https://huggingface.co/models?sort=trending
+
+AI Daily Brief · Chart · AI-assisted, source-checked.
+
+#AI #DataViz #OpenData
