@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-01",
+ "edition": "evening",
+ "key": "2026-12-01-evening",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "Netomi launches Agentic Digital Experience Studio",
+   "summary": "Netomi's Agentic Digital Experience Studio uses OpenAI's frontier intelligence to shape a brand's digital world during customer exploration.",
+   "why_it_matters": "The new studio uses OpenAI technology to customise customer digital experiences in real time.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "id": 1,
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "canonical": "https://openai.com/business/customer-stories/netomi-2026",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-11-30T08:00:00+00:00",
+   "score": 11.87
+  },
+  {
+   "headline": "OpenAI proposes initial shared AI safety standards",
+   "summary": "OpenAI has proposed a starting point for shared AI safety standards to help ensure human control as artificial intelligence capability increases.",
+   "why_it_matters": "The proposal aims to maintain human control over increasingly capable AI systems.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "id": 2,
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "canonical": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-11-30T00:00:00+00:00",
+   "score": 11.2
+  },
+  {
+   "headline": "Fields Medal winner addresses UK Parliament AI conference",
+   "summary": "University of Cambridge mathematician Timothy Gowers spoke at a conference in the UK's Houses of Parliament regarding AI developments in mathematics.",
+   "why_it_matters": "Leading mathematicians are discussing the impact of AI on mathematics with UK policymakers.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal",
+   "id": 3,
+   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "canonical": "https://technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+   "source": "MIT Technology Review",
+   "also": [],
+   "published": "2026-11-30T18:19:07+00:00",
+   "score": 10.73
+  },
+  {
+   "headline": "Google Antigravity lead discusses AI agents in software engineering",
+   "summary": "Google Antigravity lead Varun Mohan has shared insights on how autonomous agents and Gemini 4 are reshaping daily software engineering.",
+   "why_it_matters": "Autonomous agents and new Gemini models are altering daily software engineering practices.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+   "id": 4,
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "canonical": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+   "source": "Google AI Blog",
+   "also": [],
+   "published": "2026-11-30T17:00:00+00:00",
+   "score": 10.62
+  },
+  {
+   "headline": "Google launches model training control for Search Services History",
+   "summary": "Google is introducing a new setting allowing users to opt out of AI training whilst retaining their Search, Maps, and Shopping history.",
+   "why_it_matters": "Users can now prevent their data from being used for AI training without losing service history.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history.",
+   "id": 6,
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "canonical": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+   "source": "Google AI Blog",
+   "also": [],
+   "published": "2026-11-30T15:00:00+00:00",
+   "score": 10.45
+  },
+  {
+   "headline": "OpenAI calls for superintelligence limits following Anthropic proposal",
+   "summary": "OpenAI executives Sam Altman and Greg Brockman have advocated for limits on superintelligence, though their proposal lacks details on government enforcement compared to Anthropic's legislative call.",
+   "why_it_matters": "Major AI firms are calling for limits on advanced AI, though they differ on regulatory implementation.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+   "id": 7,
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "canonical": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+   "source": "TechCrunch",
+   "also": [],
+   "published": "2026-11-30T21:17:40+00:00",
+   "score": 8.98
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "Netomi launches Agentic Digital Experience Studio",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 2,
+   "headline": "OpenAI proposes initial shared AI safety standards",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 3,
+   "headline": "Fields Medal winner addresses UK Parliament AI conference",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 4,
+   "headline": "Google Antigravity lead discusses AI agents in software engineering",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 5,
+   "headline": "Unconfirmed rumours of mathematical breakthrough in number factoring",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'rumour')",
+    "hedged wording ('rumours'): not a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 6,
+   "headline": "Google launches model training control for Search Services History",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 7,
+   "headline": "OpenAI calls for superintelligence limits following Anthropic proposal",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 8,
+   "headline": "College Board reports SAT student data breach involving AI tools",
+   "problems": [
+    "hedged wording ('may'): not a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 9,
+   "headline": "AWS details EU AI Act compliance tools for Amazon SageMaker AI",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  }
+ ],
+ "errors": [],
+ "notes": [],
+ "agent": {
+  "items": [
+   {
+    "score": 100,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 1,
+    "headline": "Netomi launches Agentic Digital Experience Studio",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 80,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 2,
+    "headline": "OpenAI proposes initial shared AI safety standards",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 86,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 29,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "1 claim(s) only partly supported"
+    ],
+    "id": 3,
+    "headline": "Fields Medal winner addresses UK Parliament AI conference",
+    "article_note": "read",
+    "source": "MIT Technology Review"
+   },
+   {
+    "score": 72,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 4,
+    "headline": "Google Antigravity lead discusses AI agents in software engineering",
+    "article_note": "read",
+    "source": "Google AI Blog"
+   },
+   {
+    "score": 80,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 6,
+    "headline": "Google launches model training control for Search Services History",
+    "article_note": "read",
+    "source": "Google AI Blog"
+   },
+   {
+    "score": 72,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 7,
+    "headline": "OpenAI calls for superintelligence limits following Anthropic proposal",
+    "article_note": "read",
+    "source": "TechCrunch"
+   }
+  ],
+  "score": 72,
+  "verdict": "review carefully"
+ },
+ "created": "2026-11-30T21:32:27.200246+00:00"
+}

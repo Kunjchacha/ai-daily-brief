@@ -1,0 +1,15 @@
+Myth: you have to retrain an AI to make it use your documents.
+
+Reality: retrieval-augmented generation lets a model look up relevant documents at answer time, without retraining it.
+
+Retrieval is often the first thing to try for company documents.
+
+Swipe through for what to do about it.
+
+Which AI myth did you believe the longest?
+
+Source: https://en.wikipedia.org/wiki/Retrieval-augmented_generation
+
+AI Daily Brief · Myth vs reality · AI-assisted, source-checked.
+
+#AI #AIMyths #CriticalThinking

@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-02",
+ "edition": "morning",
+ "key": "2026-12-02-morning",
+ "format": "myth",
+ "status": "ready_for_review",
+ "mode": "curated",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "you have to retrain an AI to make it use your documents.",
+   "hook": "Myth: you have to retrain an AI to make it use your documents.",
+   "points": [
+    "Reality: retrieval-augmented generation lets a model look up relevant documents at answer time, without retraining it.",
+    "Retrieval is often the first thing to try for company documents."
+   ],
+   "takeaway": "",
+   "ask": "Which AI myth did you believe the longest?",
+   "summary": "Reality: retrieval-augmented generation lets a model look up relevant documents at answer time, without retraining it. Retrieval is often the first thing to try for company documents.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "Wikipedia: Retrieval-augmented generation",
+   "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+   "evidence_quote": "",
+   "kind": "evergreen",
+   "mode": "curated",
+   "published": null,
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": "myth-finetune",
+   "take": "",
+   "checks": [
+    "written and reviewed in this project",
+    "every claim rests on the linked source: Wikipedia: Retrieval-augmented generation"
+   ],
+   "bank": {
+    "id": "myth-finetune",
+    "myth": "Myth: you have to retrain an AI to make it use your documents.",
+    "reality": "Reality: retrieval-augmented generation lets a model look up relevant documents at answer time, without retraining it.",
+    "so_what": "Retrieval is often the first thing to try for company documents.",
+    "do": "Ask what a product retrieves, and whether it shows you the passages it used.",
+    "source": "Wikipedia: Retrieval-augmented generation",
+    "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+    "extra": ""
+   }
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-11-30T21:32:27.197386+00:00"
+}
