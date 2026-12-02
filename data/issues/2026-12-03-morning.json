@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-03",
+ "edition": "morning",
+ "key": "2026-12-03-morning",
+ "format": "infographic",
+ "status": "ready_for_review",
+ "mode": "curated",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "The AI stack",
+   "hook": "Every AI app sits on a stack. Here are the layers, from chips to you.",
+   "points": [
+    "Five layers, one idea.",
+    "Swipe from the bottom up."
+   ],
+   "takeaway": "",
+   "ask": "Which layer do you think about least?",
+   "summary": "Five layers, one idea. Swipe from the bottom up.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "",
+   "url": "",
+   "evidence_quote": "",
+   "kind": "evergreen",
+   "mode": "curated",
+   "published": null,
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": "the-ai-stack",
+   "take": "",
+   "checks": [
+    "written and reviewed in this project",
+    "own writing: no claims about any product",
+    "includes the reminder not to paste customer or company data where data is involved"
+   ],
+   "slides": [
+    {
+     "kicker": "The stack",
+     "title": "Bottom to top",
+     "flow": [
+      "Chips and hardware: GPUs and other accelerators",
+      "Cloud and data centres: where the chips live",
+      "Models: the trained systems",
+      "Tools and applications: what you actually use",
+      "You: the question and the judgement"
+     ]
+    }
+   ],
+   "source_note": "Written for AI Daily Brief. No claims about any product."
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-02T05:57:32.899741+00:00"
+}
