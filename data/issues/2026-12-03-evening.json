@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-03",
+ "edition": "evening",
+ "key": "2026-12-03-evening",
+ "status": "ready_for_review",
+ "mode": "extractive",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "The demand for frontier intelligence",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 1,
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "canonical": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-02T20:00:00+00:00",
+   "score": 11.8
+  },
+  {
+   "headline": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 2,
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "canonical": "https://openai.com/business/customer-stories/leave-a-nest",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-02T20:00:00+00:00",
+   "score": 11.8
+  },
+  {
+   "headline": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 3,
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "canonical": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+   "source": "TechCrunch",
+   "also": [],
+   "published": "2026-12-03T02:10:36+00:00",
+   "score": 8.31
+  },
+  {
+   "headline": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on G",
+   "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 4,
+   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "canonical": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
+   "source": "NVIDIA Blog",
+   "also": [],
+   "published": "2026-12-02T21:58:18+00:00",
+   "score": 7.96
+  },
+  {
+   "headline": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a ca",
+   "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 5,
+   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "canonical": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
+   "source": "TechCrunch",
+   "also": [],
+   "published": "2026-12-02T20:46:53+00:00",
+   "score": 7.86
+  },
+  {
+   "headline": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+   "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to...",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 6,
+   "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "canonical": "https://theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "source": "The Verge",
+   "also": [],
+   "published": "2026-12-02T19:01:43+00:00",
+   "score": 7.72
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "The demand for frontier intelligence",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 2,
+   "headline": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 3,
+   "headline": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 4,
+   "headline": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on G",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 5,
+   "headline": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a ca",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 6,
+   "headline": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 7,
+   "headline": "How do you build securely when AI is writing more of the code?",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 8,
+   "headline": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 9,
+   "headline": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "AI writing failed (groq: request failed (HTTP 400: Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.); gemini: no usable Gemini model (tried gemini-3.6-flash, gemini-3.5-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash; last error gemini-2.5-flash: request failed (Timeout: AI time budget used up))); used the extractive fallback"
+ ],
+ "agent": {
+  "items": [
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 1,
+    "headline": "The demand for frontier intelligence",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 2,
+    "headline": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 3,
+    "headline": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "article_note": "read",
+    "source": "TechCrunch"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 4,
+    "headline": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on G",
+    "article_note": "read",
+    "source": "NVIDIA Blog"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 5,
+    "headline": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a ca",
+    "article_note": "read",
+    "source": "TechCrunch"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 6,
+    "headline": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+    "article_note": "read",
+    "source": "The Verge"
+   }
+  ],
+  "score": 37,
+  "verdict": "skip today"
+ },
+ "created": "2026-12-03T10:24:59.065555+00:00"
+}

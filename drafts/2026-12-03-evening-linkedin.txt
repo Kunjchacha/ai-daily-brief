@@ -1,0 +1,37 @@
+AI Daily Brief: Thursday 3 December 2026 (Evening edition)
+
+6 AI developments worth your time today:
+
+1. The demand for frontier intelligence
+OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.
+Why it matters: [ADD YOUR LINE]
+Source: https://openai.com/index/the-demand-for-frontier-intelligence
+
+2. How Leave a Nest’s CIO caught an outdated slide with his dot
+The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.
+Why it matters: [ADD YOUR LINE]
+Source: https://openai.com/business/customer-stories/leave-a-nest
+
+3. OpenAI reverses Cursor cutoff after new deal with SpaceX
+Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.
+Why it matters: [ADD YOUR LINE]
+Source: https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/
+
+4. ‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on G
+In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials.
+Why it matters: [ADD YOUR LINE]
+Source: https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/
+
+5. Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a ca
+The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.
+Why it matters: [ADD YOUR LINE]
+Source: https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/
+
+6. Google says its new Gemini 4 voice model is faster — and can speak before you do
+Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a "proactive video" option to developers, which allows the AI chatbot to...
+Why it matters: [ADD YOUR LINE]
+Source: https://www.theverge.com/tech/1048977/google-gemini-4-live-launch
+
+AI-assisted, source-checked.
+
+#AI #ArtificialIntelligence #AINews

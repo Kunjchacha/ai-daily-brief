@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-04",
+ "edition": "morning",
+ "key": "2026-12-04-morning",
+ "format": "paper",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+   "hook": "A new AI paper is getting attention: Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+   "points": [
+    "The authors introduce Beers, an end-to-end unified multimodal model that directly preserves the native visual encoder and language backbone of a pretrained vision-language model, adding a dimension bottleneck, gated detail-residual pathway, and three Transformer blocks for pixel prediction and training it with masked image reconstruction and instruction-based editing. They report that Beers achieves state-of-the-art generation performance among UMMs of comparable scale while nearly fully preserving the VLM's understanding capabilities.",
+    "The authors report: \"Extensive experiments demonstrate that Beers achieves state-of-the-art generation performance among UMMs of comparable scale while nearly fully preserving the VLM's understanding capabilities.\""
+   ],
+   "takeaway": "These are the authors' own claims, and a preprint may not have been peer reviewed yet.",
+   "ask": "Does this match what you see in practice?",
+   "summary": "The authors introduce Beers, an end-to-end unified multimodal model that directly preserves the native visual encoder and language backbone of a pretrained vision-language model, adding a dimension bottleneck, gated detail-residual pathway, and three Transformer blocks for pixel prediction and training it with masked image reconstruction and instruction-based editing. They report that Beers achieves state-of-the-art generation performance among UMMs of comparable scale while nearly fully preserving the VLM's understanding capabilities. The authors report: \"Extensive experiments demonstrate that Beers achieves state-of-the-art generation performance among UMMs of comparable scale while nearly fully preserving the VLM's understanding capabilities.\"",
+   "details": "",
+   "why_it_matters": "",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.03216",
+   "evidence_quote": "Extensive experiments demonstrate that Beers achieves state-of-the-art generation performance among UMMs of comparable scale while nearly fully preserving the VLM's understanding capabilities.",
+   "kind": "research",
+   "mode": "llm",
+   "published": "2026-12-02T00:00:00.000Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "summary checked against the abstract: the quote below is a word-for-word match",
+    "every number in the summary appears in the abstract",
+    "61 upvotes on Hugging Face Daily Papers",
+    "labelled as the authors' own claims, not independently verified"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-03T10:24:59.062326+00:00"
+}
