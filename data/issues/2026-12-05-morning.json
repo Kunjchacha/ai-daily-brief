@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-05",
+ "edition": "morning",
+ "key": "2026-12-05-morning",
+ "format": "comparison",
+ "status": "ready_for_review",
+ "mode": "curated",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "Search engine or AI assistant?",
+   "hook": "Both answer questions. They fail in different ways.",
+   "points": [
+    "Know which to trust for what.",
+    "Swipe for the comparison."
+   ],
+   "takeaway": "",
+   "ask": "Which do you reach for first?",
+   "summary": "Know which to trust for what. Swipe for the comparison.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "",
+   "url": "",
+   "evidence_quote": "",
+   "kind": "evergreen",
+   "mode": "curated",
+   "published": null,
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": "search-vs-assistant",
+   "take": "",
+   "checks": [
+    "written and reviewed in this project",
+    "own writing: no claims about any product",
+    "includes the reminder not to paste customer or company data where data is involved"
+   ],
+   "slides": [
+    {
+     "kicker": "Side by side",
+     "title": "Two ways to ask",
+     "compare": true,
+     "left": {
+      "head": "Search engine",
+      "items": [
+       "Finds pages written by people",
+       "You read and judge the source",
+       "Good for facts you need to verify",
+       "Can be slow for synthesis"
+      ]
+     },
+     "right": {
+      "head": "AI assistant",
+      "items": [
+       "Writes new text from patterns",
+       "Fast for drafts and summaries",
+       "Can sound sure and be wrong",
+       "Check anything important against a source"
+      ]
+     }
+    }
+   ],
+   "source_note": "Written for AI Daily Brief. No claims about any product."
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-04T09:05:18.117854+00:00"
+}

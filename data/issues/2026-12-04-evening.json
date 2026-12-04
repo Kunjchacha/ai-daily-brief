@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-04",
+ "edition": "evening",
+ "key": "2026-12-04-evening",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "Intuit and OpenAI build NightFalcon for security workflows",
+   "summary": "Intuit and OpenAI have developed NightFalcon to secure complex workflows. The tool combines Intuit's business context with OpenAI's cyber capabilities to automate investigations and assist with remediation.",
+   "why_it_matters": "The partnership aims to streamline cybersecurity tasks by combining enterprise context with advanced AI capabilities.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "id": 1,
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "canonical": "https://openai.com/business/customer-stories/intuit",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-03T14:00:00+00:00",
+   "score": 11.41
+  },
+  {
+   "headline": "OpenAI details its framework for measuring AI alignment",
+   "summary": "OpenAI has outlined its methodology for measuring AI alignment. The approach relies on static evaluations, continuous monitoring during training and deployment, and adversarial auditing.",
+   "why_it_matters": "Evaluating alignment helps developers identify the strengths and limitations of safety measures across model lifecycles.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing.",
+   "id": 2,
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "canonical": "https://openai.com/index/how-we-measure-alignment",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-03T12:00:00+00:00",
+   "score": 11.24
+  },
+  {
+   "headline": "Nvidia CEO Jensen Huang questioned by US Senators",
+   "summary": "US Senators from both political parties questioned Nvidia CEO Jensen Huang regarding chip smuggling to China, his relationship with Donald Trump, and an affair with a former Megaspeed executive.",
+   "why_it_matters": "Nvidia's leadership faces heightened congressional scrutiny regarding regulatory compliance and personal conduct.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+   "id": 7,
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "canonical": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+   "source": "TechCrunch",
+   "also": [],
+   "published": "2026-12-04T00:35:52+00:00",
+   "score": 8.29
+  },
+  {
+   "headline": "Nvidia executive outlines vision for super intelligence factories",
+   "summary": "Speaking at GTC Washington, Nvidia's Senior Vice President of Networking Gilad Shainer described all components of a super intelligence factory as functioning as a single unit of computing.",
+   "why_it_matters": "Nvidia emphasizes networking as a key element in integrating server hardware into unified computing systems.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing.",
+   "id": 9,
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "canonical": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
+   "source": "NVIDIA Blog",
+   "also": [],
+   "published": "2026-12-03T23:53:06+00:00",
+   "score": 8.23
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "Intuit and OpenAI build NightFalcon for security workflows",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 2,
+   "headline": "OpenAI details its framework for measuring AI alignment",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 3,
+   "headline": "Google Meet upgrades real-time translation to Gemini 4 Live Translate",
+   "problems": [
+    "second pass: The draft claims the update enhances 'natural phrasing', which is not mentioned in the source text."
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 4,
+   "headline": "Google Meet introduces AI video recaps powered by Google Vids",
+   "problems": [
+    "second pass: The draft specifies 'English-language meetings', but the language restriction is not mentioned in the source text."
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 7,
+   "headline": "Nvidia CEO Jensen Huang questioned by US Senators",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 8,
+   "headline": "Senator Elizabeth Warren suggests DOJ referral for Nvidia CEO",
+   "problems": [
+    "names not in source: CEO, Elizabeth, Nvidia, Senator"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 9,
+   "headline": "Nvidia executive outlines vision for super intelligence factories",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "story 5 skipped by the writer: source text too thin",
+  "story 6 skipped by the writer: source text too thin"
+ ],
+ "agent": {
+  "items": [
+   {
+    "score": 89,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 32,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "1 claim(s) only partly supported"
+    ],
+    "id": 1,
+    "headline": "Intuit and OpenAI build NightFalcon for security workflows",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 77,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 32,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "1 claim(s) only partly supported"
+    ],
+    "id": 2,
+    "headline": "OpenAI details its framework for measuring AI alignment",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 72,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 7,
+    "headline": "Nvidia CEO Jensen Huang questioned by US Senators",
+    "article_note": "read",
+    "source": "TechCrunch"
+   },
+   {
+    "score": 92,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 9,
+    "headline": "Nvidia executive outlines vision for super intelligence factories",
+    "article_note": "read",
+    "source": "NVIDIA Blog"
+   }
+  ],
+  "score": 72,
+  "verdict": "review carefully"
+ },
+ "created": "2026-12-04T09:05:18.120128+00:00"
+}
