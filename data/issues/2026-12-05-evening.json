@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-05",
+ "edition": "evening",
+ "key": "2026-12-05-evening",
+ "format": "model",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "baidu/Unlimited-SVG",
+   "hook": "20,060 downloads in the last 30 days, and trending on Hugging Face right now: baidu/Unlimited-SVG.",
+   "points": [
+    "An image-text-to-text model, published on Hugging Face under the MIT licence.",
+    "20,060 downloads in the last 30 days and 1,761 likes."
+   ],
+   "takeaway": "Trending means popular, not proven. Read the model card and the licence first.",
+   "ask": "Would you try it? What would you test it on?",
+   "summary": "An image-text-to-text model, published on Hugging Face under the MIT licence. 20,060 downloads in the last 30 days and 1,761 likes.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "evidence_quote": "baidu/Unlimited-SVG | image-text-to-text | license:MIT",
+   "kind": "listing",
+   "mode": "data",
+   "published": "2026-11-25T03:40:42.000Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "licence stated (MIT)",
+    "20,060 downloads (last 30 days)",
+    "on the site's own trending list",
+    "not featured before"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot evening, 20:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-04T19:23:17.258517+00:00"
+}

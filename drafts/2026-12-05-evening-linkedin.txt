@@ -1,0 +1,15 @@
+20,060 downloads in the last 30 days, and trending on Hugging Face right now: baidu/Unlimited-SVG.
+
+An image-text-to-text model, published on Hugging Face under the MIT licence.
+
+20,060 downloads in the last 30 days and 1,761 likes.
+
+Takeaway: Trending means popular, not proven. Read the model card and the licence first.
+
+Would you try it? What would you test it on?
+
+Source: https://huggingface.co/baidu/Unlimited-SVG
+
+AI Daily Brief · Model spotlight · AI-assisted, source-checked.
+
+#AI #OpenSource #HuggingFace

@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-06",
+ "edition": "morning",
+ "key": "2026-12-06-morning",
+ "format": "quiz",
+ "status": "ready_for_review",
+ "mode": "curated",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "Quiz: name that term",
+   "hook": "Four one-line descriptions. Can you name the AI term?",
+   "points": [
+    "Match each description to the term.",
+    "Answers on the next slide."
+   ],
+   "takeaway": "",
+   "ask": "How many did you get?",
+   "summary": "Match each description to the term. Answers on the next slide.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "Google Machine Learning glossary",
+   "url": "https://developers.google.com/machine-learning/glossary",
+   "evidence_quote": "",
+   "kind": "evergreen",
+   "mode": "curated",
+   "published": null,
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": "quiz-name-that-term",
+   "take": "",
+   "checks": [
+    "written and reviewed in this project",
+    "source: Google Machine Learning glossary",
+    "includes the reminder not to paste customer or company data where data is involved"
+   ],
+   "slides": [
+    {
+     "kicker": "Question",
+     "title": "Name the term",
+     "items": [
+      "A model that reads both text and images",
+      "Looking documents up before answering",
+      "A confident answer that is false",
+      "A model using search and code over several steps"
+     ],
+     "ordered": true
+    },
+    {
+     "kicker": "Answers",
+     "title": "Check yourself",
+     "items": [
+      "1: Multimodal",
+      "2: Retrieval-augmented generation (RAG)",
+      "3: Hallucination",
+      "4: An agent"
+     ]
+    }
+   ],
+   "source_note": "Source: Google Machine Learning glossary, https://developers.google.com/machine-learning/glossary"
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-04T19:23:17.258517+00:00"
+}
