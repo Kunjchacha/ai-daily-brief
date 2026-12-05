@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-06",
+ "edition": "evening",
+ "key": "2026-12-06-evening",
+ "format": "repo",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "wrong-nebula/forma",
+   "hook": "9,357 GitHub stars in 3 days. What is wrong-nebula/forma?",
+   "points": [
+    "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "Language: Rust. Licence: GPL-3.0. Created 3 days ago."
+   ],
+   "takeaway": "Stars show popularity, not quality. Read the licence and the code before you rely on it.",
+   "ask": "Would you run it? What would you check first?",
+   "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server Language: Rust. Licence: GPL-3.0. Created 3 days ago.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "GitHub",
+   "url": "https://github.com/wrong-nebula/forma",
+   "evidence_quote": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "kind": "listing",
+   "mode": "data",
+   "published": "2026-12-02T18:09:07Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "licence stated (GPL-3.0)",
+    "created 3 days ago, 9,357 stars",
+    "not featured before",
+    "description is the owner's own text, plain and not spam-listed"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot evening, 20:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-05T18:52:49.381397+00:00"
+}

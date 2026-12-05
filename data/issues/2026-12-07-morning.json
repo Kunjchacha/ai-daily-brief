@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-07",
+ "edition": "morning",
+ "key": "2026-12-07-morning",
+ "format": "workflow",
+ "status": "ready_for_review",
+ "mode": "curated",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "Turn messy meeting notes into clear actions",
+   "hook": "You have 40 minutes of notes and no idea what anyone agreed to.",
+   "points": [
+    "Notes from a meeting are rarely written in an order that shows who must do what.",
+    "Inside: the steps, a copy-and-paste prompt and what to check before you use the result."
+   ],
+   "takeaway": "",
+   "ask": "What task would you like a prompt for next?",
+   "summary": "Notes from a meeting are rarely written in an order that shows who must do what. Inside: the steps, a copy-and-paste prompt and what to check before you use the result.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "",
+   "url": "",
+   "evidence_quote": "",
+   "kind": "how-to",
+   "mode": "curated",
+   "published": null,
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": "meeting-notes",
+   "take": "",
+   "checks": [
+    "written and reviewed in this project: a prompt template, no claims about any product",
+    "includes the reminder not to paste customer or company data"
+   ],
+   "bank": {
+    "id": "meeting-notes",
+    "title": "Turn messy meeting notes into clear actions",
+    "hook": "You have 40 minutes of notes and no idea what anyone agreed to.",
+    "problem": "Notes from a meeting are rarely written in an order that shows who must do what.",
+    "steps": [
+     "Paste your own rough notes (remove names of customers and any company data).",
+     "Ask for decisions, actions with an owner, and open questions, in three separate lists.",
+     "Read it against your notes and fix anything it guessed."
+    ],
+    "prompt": "Here are my rough meeting notes: [paste notes]. List (1) decisions made, (2) actions with an owner and a due date if stated, (3) open questions. If something is not stated, write 'not stated' instead of guessing.",
+    "checks": [
+     "Every owner and date appears in your original notes.",
+     "Nothing is listed as decided that was only discussed."
+    ],
+    "mistake": "Letting the AI fill gaps with names or dates it made up.",
+    "privacy": "Do not paste customer or company data into an AI tool."
+   }
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-05T18:52:49.381397+00:00"
+}

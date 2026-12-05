@@ -1,0 +1,22 @@
+# Review notes: 2026-12-06-evening
+
+- Status: **ready_for_review** (nothing is posted until you approve it)
+- Rule checks (no AI judgement of the facts): licence stated (GPL-3.0); created 3 days ago, 9,357 stars; not featured before; description is the owner's own text, plain and not spam-listed
+- Writing mode: data
+- Items kept: 1 | dropped: 0
+
+## What each item rests on
+Check that each is a CONFIRMED FACT (something that has happened or been officially announced), not a rumour or opinion.
+
+1. **wrong-nebula/forma**: listing; GitHub, 3 days old
+   Source says: "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+
+## Notes
+- slot evening, 20:00 IST
+
+## Your approval step (nothing goes out without it)
+1. Open each source link and read it. Accuracy and judgement are your job, not the script's.
+2. Open `drafts/2026-12-06-evening-issue.md`, edit anything you want, set `Include: no` on anything that is not a confirmed fact,
+   replace any `[ADD YOUR LINE]`, then change `Status: DRAFT` to `Status: APPROVED` and save.
+3. Run Actions > **Approve issue** with this date. It produces the final post (sources included) from YOUR text.
+4. Post the final text on LinkedIn (or queue it in Buffer), then run Actions > **Publish approved issue**.

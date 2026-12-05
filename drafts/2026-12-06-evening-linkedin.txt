@@ -1,0 +1,15 @@
+9,357 GitHub stars in 3 days. What is wrong-nebula/forma?
+
+A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
+
+Language: Rust. Licence: GPL-3.0. Created 3 days ago.
+
+Takeaway: Stars show popularity, not quality. Read the licence and the code before you rely on it.
+
+Would you run it? What would you check first?
+
+Source: https://github.com/wrong-nebula/forma
+
+AI Daily Brief · Open-source spotlight · AI-assisted, source-checked.
+
+#AI #OpenSource #GitHub
