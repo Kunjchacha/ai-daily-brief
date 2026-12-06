@@ -1,0 +1,15 @@
+4,797 GitHub stars in 10 days. What is gary23w/f-ck_data_brokers?
+
+f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+
+Language: Python. Licence: MIT. Created 10 days ago.
+
+Takeaway: Stars show popularity, not quality. Read the licence and the code before you rely on it.
+
+Would you run it? What would you check first?
+
+Source: https://github.com/gary23w/f-ck_data_brokers
+
+AI Daily Brief · Open-source spotlight · AI-assisted, source-checked.
+
+#AI #OpenSource #GitHub

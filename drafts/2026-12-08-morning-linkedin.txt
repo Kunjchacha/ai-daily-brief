@@ -1,0 +1,13 @@
+'image text to text' is the most common task among the 50 models trending on Hugging Face right now: 23 of 50.
+
+One look at what builders are working on this week, by task.
+
+Swipe for the chart and how to read it.
+
+What would you like us to chart next?
+
+Source: https://huggingface.co/models?sort=trending
+
+AI Daily Brief · Chart · AI-assisted, source-checked.
+
+#AI #DataViz #OpenData

@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-07",
+ "edition": "evening",
+ "key": "2026-12-07-evening",
+ "format": "repo",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "gary23w/f-ck_data_brokers",
+   "hook": "4,797 GitHub stars in 10 days. What is gary23w/f-ck_data_brokers?",
+   "points": [
+    "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "Language: Python. Licence: MIT. Created 10 days ago."
+   ],
+   "takeaway": "Stars show popularity, not quality. Read the licence and the code before you rely on it.",
+   "ask": "Would you run it? What would you check first?",
+   "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. Language: Python. Licence: MIT. Created 10 days ago.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "GitHub",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "evidence_quote": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "kind": "listing",
+   "mode": "data",
+   "published": "2026-11-26T17:53:07Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "licence stated (MIT)",
+    "created 10 days ago, 4,797 stars",
+    "not featured before",
+    "description is the owner's own text, plain and not spam-listed"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot evening, 20:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-06T18:50:09.892869+00:00"
+}

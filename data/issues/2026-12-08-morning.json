@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-08",
+ "edition": "morning",
+ "key": "2026-12-08-morning",
+ "format": "chart",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "What the 50 trending models do",
+   "hook": "'image text to text' is the most common task among the 50 models trending on Hugging Face right now: 23 of 50.",
+   "points": [
+    "One look at what builders are working on this week, by task."
+   ],
+   "takeaway": "",
+   "ask": "What would you like us to chart next?",
+   "summary": "One look at what builders are working on this week, by task.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/models?sort=trending",
+   "evidence_quote": "",
+   "kind": "data",
+   "mode": "data",
+   "published": null,
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": "chart-tasks",
+   "take": "",
+   "checks": [
+    "every number comes straight from the Hugging Face API: Source: Hugging Face API, fetched 07 Dec 2026, 00:20 IST.",
+    "the headline is a template filled with those numbers, not written by an AI",
+    "the chart says what it does not show"
+   ],
+   "slides": [
+    {
+     "kicker": "Chart",
+     "title": "What the 50 trending models do",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 664\" width=\"900\" height=\"664\" font-family=\"Helvetica Neue,Helvetica,Arial,sans-serif\"><text x=\"0\" y=\"38\" font-size=\"28\" fill=\"#E2E8F0\">image text to text</text><rect x=\"0\" y=\"50\" width=\"710\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"724\" y=\"75\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">23 models</text><text x=\"0\" y=\"130\" font-size=\"28\" fill=\"#E2E8F0\">text generation</text><rect x=\"0\" y=\"142\" width=\"339\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"353\" y=\"167\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">11 models</text><text x=\"0\" y=\"222\" font-size=\"28\" fill=\"#E2E8F0\">image to image</text><rect x=\"0\" y=\"234\" width=\"61\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"75\" y=\"259\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">2 models</text><text x=\"0\" y=\"314\" font-size=\"28\" fill=\"#E2E8F0\">image to video</text><rect x=\"0\" y=\"326\" width=\"61\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"75\" y=\"351\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">2 models</text><text x=\"0\" y=\"406\" font-size=\"28\" fill=\"#E2E8F0\">any to any</text><rect x=\"0\" y=\"418\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"44\" y=\"443\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">1 model</text><text x=\"0\" y=\"498\" font-size=\"28\" fill=\"#E2E8F0\">feature extraction</text><rect x=\"0\" y=\"510\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"44\" y=\"535\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">1 model</text><text x=\"0\" y=\"590\" font-size=\"28\" fill=\"#E2E8F0\">audio to audio</text><rect x=\"0\" y=\"602\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"44\" y=\"627\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">1 model</text></svg>"
+    },
+    {
+     "kicker": "How to read it",
+     "title": "What it shows, and what it does not",
+     "compare": true,
+     "left": {
+      "head": "Shows",
+      "items": [
+       "The task each of the 50 trending models is tagged with on Hugging Face"
+      ]
+     },
+     "right": {
+      "head": "Does not show",
+      "items": [
+       "How good the models are at the task",
+       "Models without a task tag"
+      ]
+     }
+    }
+   ],
+   "source_note": "Source: Hugging Face API, fetched 07 Dec 2026, 00:20 IST."
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-06T18:50:09.892869+00:00"
+}
