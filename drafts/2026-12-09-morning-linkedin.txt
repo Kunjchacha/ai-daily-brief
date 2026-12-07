@@ -1,0 +1,15 @@
+Myth: a smaller AI model is always much worse than a bigger one.
+
+Reality: in knowledge distillation a smaller model is trained to imitate a larger one, aiming to keep much of its ability at lower cost.
+
+Size is one factor, not the whole story.
+
+Swipe through for what to do about it.
+
+Which AI myth did you believe the longest?
+
+Source: https://en.wikipedia.org/wiki/Knowledge_distillation
+
+AI Daily Brief · Myth vs reality · AI-assisted, source-checked.
+
+#AI #AIMyths #CriticalThinking

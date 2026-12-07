@@ -1,0 +1,15 @@
+133,411 downloads in the last 30 days, and trending on Hugging Face right now: Qwen/Qwen4-35B-A3B.
+
+An image-text-to-text model, published on Hugging Face under the Apache-2.0 licence.
+
+133,411 downloads in the last 30 days and 6,403 likes.
+
+Takeaway: Trending means popular, not proven. Read the model card and the licence first.
+
+Would you try it? What would you test it on?
+
+Source: https://huggingface.co/Qwen/Qwen4-35B-A3B
+
+AI Daily Brief · Model spotlight · AI-assisted, source-checked.
+
+#AI #OpenSource #HuggingFace

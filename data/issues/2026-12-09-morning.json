@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-09",
+ "edition": "morning",
+ "key": "2026-12-09-morning",
+ "format": "myth",
+ "status": "ready_for_review",
+ "mode": "curated",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "a smaller AI model is always much worse than a bigger one.",
+   "hook": "Myth: a smaller AI model is always much worse than a bigger one.",
+   "points": [
+    "Reality: in knowledge distillation a smaller model is trained to imitate a larger one, aiming to keep much of its ability at lower cost.",
+    "Size is one factor, not the whole story."
+   ],
+   "takeaway": "",
+   "ask": "Which AI myth did you believe the longest?",
+   "summary": "Reality: in knowledge distillation a smaller model is trained to imitate a larger one, aiming to keep much of its ability at lower cost. Size is one factor, not the whole story.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "Wikipedia: Knowledge distillation",
+   "url": "https://en.wikipedia.org/wiki/Knowledge_distillation",
+   "evidence_quote": "",
+   "kind": "evergreen",
+   "mode": "curated",
+   "published": null,
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": "myth-small",
+   "take": "",
+   "checks": [
+    "written and reviewed in this project",
+    "every claim rests on the linked source: Wikipedia: Knowledge distillation"
+   ],
+   "bank": {
+    "id": "myth-small",
+    "myth": "Myth: a smaller AI model is always much worse than a bigger one.",
+    "reality": "Reality: in knowledge distillation a smaller model is trained to imitate a larger one, aiming to keep much of its ability at lower cost.",
+    "so_what": "Size is one factor, not the whole story.",
+    "do": "Test a smaller model on your own task before you pay for a bigger one.",
+    "source": "Wikipedia: Knowledge distillation",
+    "url": "https://en.wikipedia.org/wiki/Knowledge_distillation",
+    "extra": ""
+   }
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-07T21:59:29.229259+00:00"
+}
