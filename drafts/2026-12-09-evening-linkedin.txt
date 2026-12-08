@@ -1,0 +1,27 @@
+AI Daily Brief: Wednesday 9 December 2026 (Evening edition)
+
+4 AI developments worth your time today:
+
+1. Perplexity showcases GPT-6 Astra and Sol, builds software with Codex and Daybreak
+Perplexity demonstrates that its users can complete complex tasks using GPT-6 Astra and GPT-6 Sol, and its engineers are building software with Codex and Daybreak.
+Why it matters: It highlights new AI tools that could enhance search and software development.
+Source: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+
+2. Millennium expands access to ChatGPT and Codex under multiyear agreement
+Millennium will broaden access to ChatGPT and Codex through a multiyear deal, with OpenAI engineers remaining engaged with the firm’s teams.
+Why it matters: Broader access could accelerate AI adoption in the investment sector.
+Source: https://openai.com/index/millennium-expands-openai-access
+
+3. Niantic Spatial unveils Vega AI model for rapid 3D mapping
+Niantic Spatial introduced Vega, an AI model that converts photos and sensor data into accurate 3D maps of the real world more quickly than before, aiming to aid machine navigation.
+Why it matters: Improved 3D mapping can enhance autonomous navigation and AR applications.
+Source: https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/
+
+4. Google Search adds image creation and editing with Nano Banana 3
+Google Search now supports creating and editing images using the Nano Banana 3 model, offering step‑by‑step editing and transparent backgrounds.
+Why it matters: Integrated image editing could streamline visual content creation directly in search.
+Source: https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
+
+AI-assisted, source-checked.
+
+#AI #ArtificialIntelligence #AINews

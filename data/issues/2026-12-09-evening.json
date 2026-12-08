@@ -1,0 +1,241 @@
+{
+ "date": "2026-12-09",
+ "edition": "evening",
+ "key": "2026-12-09-evening",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "Perplexity showcases GPT-6 Astra and Sol, builds software with Codex and Daybreak",
+   "summary": "Perplexity demonstrates that its users can complete complex tasks using GPT-6 Astra and GPT-6 Sol, and its engineers are building software with Codex and Daybreak.",
+   "why_it_matters": "It highlights new AI tools that could enhance search and software development.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "id": 1,
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "canonical": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-08T08:00:00+00:00",
+   "score": 11.95
+  },
+  {
+   "headline": "Millennium expands access to ChatGPT and Codex under multiyear agreement",
+   "summary": "Millennium will broaden access to ChatGPT and Codex through a multiyear deal, with OpenAI engineers remaining engaged with the firm’s teams.",
+   "why_it_matters": "Broader access could accelerate AI adoption in the investment sector.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.",
+   "id": 2,
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "canonical": "https://openai.com/index/millennium-expands-openai-access",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-08T05:00:00+00:00",
+   "score": 11.7
+  },
+  {
+   "headline": "Niantic Spatial unveils Vega AI model for rapid 3D mapping",
+   "summary": "Niantic Spatial introduced Vega, an AI model that converts photos and sensor data into accurate 3D maps of the real world more quickly than before, aiming to aid machine navigation.",
+   "why_it_matters": "Improved 3D mapping can enhance autonomous navigation and AR applications.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world.",
+   "id": 3,
+   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "canonical": "https://technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+   "source": "MIT Technology Review",
+   "also": [],
+   "published": "2026-12-08T17:00:00+00:00",
+   "score": 10.7
+  },
+  {
+   "headline": "Google Search adds image creation and editing with Nano Banana 3",
+   "summary": "Google Search now supports creating and editing images using the Nano Banana 3 model, offering step‑by‑step editing and transparent backgrounds.",
+   "why_it_matters": "Integrated image editing could streamline visual content creation directly in search.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Create and edit images in Google Search with Nano Banana 3.",
+   "id": 4,
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "canonical": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+   "source": "Google AI Blog",
+   "also": [],
+   "published": "2026-12-08T17:00:00+00:00",
+   "score": 10.7
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "Perplexity showcases GPT-6 Astra and Sol, builds software with Codex and Daybreak",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 2,
+   "headline": "Millennium expands access to ChatGPT and Codex under multiyear agreement",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 3,
+   "headline": "Niantic Spatial unveils Vega AI model for rapid 3D mapping",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 4,
+   "headline": "Google Search adds image creation and editing with Nano Banana 3",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 5,
+   "headline": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "problems": [
+    "no AI fact check for this story (the AI could not handle it): not shown as a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 6,
+   "headline": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Dataset",
+   "problems": [
+    "no AI fact check for this story (the AI could not handle it): not shown as a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 7,
+   "headline": "A web app for running live transcription through Cohere Transcribe 2",
+   "problems": [
+    "no AI fact check for this story (the AI could not handle it): not shown as a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 8,
+   "headline": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "problems": [
+    "no AI fact check for this story (the AI could not handle it): not shown as a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 9,
+   "headline": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "problems": [
+    "no AI fact check for this story (the AI could not handle it): not shown as a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "story 5: no usable AI output, used extractive text",
+  "story 6: no usable AI output, used extractive text",
+  "story 7: no usable AI output, used extractive text",
+  "story 8: no usable AI output, used extractive text",
+  "story 9: no usable AI output, used extractive text"
+ ],
+ "agent": {
+  "items": [
+   {
+    "score": 70,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 0
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "hedged wording"
+    ],
+    "id": 1,
+    "headline": "Perplexity showcases GPT-6 Astra and Sol, builds software with Codex and Daybreak",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 70,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 0
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "hedged wording"
+    ],
+    "id": 2,
+    "headline": "Millennium expands access to ChatGPT and Codex under multiyear agreement",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 92,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 3,
+    "headline": "Niantic Spatial unveils Vega AI model for rapid 3D mapping",
+    "article_note": "read",
+    "source": "MIT Technology Review"
+   },
+   {
+    "score": 70,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 0
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "hedged wording"
+    ],
+    "id": 4,
+    "headline": "Google Search adds image creation and editing with Nano Banana 3",
+    "article_note": "read",
+    "source": "Google AI Blog"
+   }
+  ],
+  "score": 70,
+  "verdict": "review carefully"
+ },
+ "created": "2026-12-08T20:38:31.369845+00:00"
+}

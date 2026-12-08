@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-10",
+ "edition": "morning",
+ "key": "2026-12-10-morning",
+ "format": "infographic",
+ "status": "ready_for_review",
+ "mode": "curated",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "Prompt patterns cheat sheet",
+   "hook": "Five ways to word a prompt that reliably help.",
+   "points": [
+    "Pick one and try it today.",
+    "Swipe for the table."
+   ],
+   "takeaway": "",
+   "ask": "Which pattern do you use most?",
+   "summary": "Pick one and try it today. Swipe for the table.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "Wikipedia: Prompt engineering",
+   "url": "https://en.wikipedia.org/wiki/Prompt_engineering",
+   "evidence_quote": "",
+   "kind": "evergreen",
+   "mode": "curated",
+   "published": null,
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": "prompt-patterns",
+   "take": "",
+   "checks": [
+    "written and reviewed in this project",
+    "source: Wikipedia: Prompt engineering",
+    "includes the reminder not to paste customer or company data where data is involved"
+   ],
+   "slides": [
+    {
+     "kicker": "Patterns",
+     "title": "Pattern and example",
+     "head": [
+      "Pattern",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Role",
+       "'You are a careful editor.'"
+      ],
+      [
+       "Examples",
+       "Show one good answer and ask for more like it"
+      ],
+      [
+       "Format",
+       "'Answer in a table with three columns.'"
+      ],
+      [
+       "Step by step",
+       "'Think through it step by step before answering.'"
+      ],
+      [
+       "Limits",
+       "'Use only the text below. Say not stated if unsure.'"
+      ]
+     ]
+    }
+   ],
+   "source_note": "Source: Wikipedia: Prompt engineering, https://en.wikipedia.org/wiki/Prompt_engineering"
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-08T20:38:31.366088+00:00"
+}
