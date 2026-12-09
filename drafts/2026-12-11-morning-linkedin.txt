@@ -1,0 +1,15 @@
+A new AI paper is getting attention: ECOS: Exploration-Calibrated On-Policy Self-Distillation
+
+The authors introduce Exploration-Calibrated On-policy Self-distillation (ECOS), a method that estimates the entropy impact of extrapolated self-distillation targets and adjusts them to avoid excessive entropy reduction. They report that ECOS achieves superior task performance and better cross-seed stability across fifteen task--scale settings.
+
+The authors report: "Experiments across fifteen task--scale settings show that ECOS achieves superior task performance with improved cross-seed stability."
+
+Takeaway: These are the authors' own claims, and a preprint may not have been peer reviewed yet.
+
+Does this match what you see in practice?
+
+Source: https://arxiv.org/abs/2612.09310
+
+AI Daily Brief · Research in plain English · AI-assisted, source-checked.
+
+#AI #Research #MachineLearning

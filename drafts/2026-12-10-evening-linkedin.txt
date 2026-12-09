@@ -1,0 +1,32 @@
+AI Daily Brief: Thursday 10 December 2026 (Evening edition)
+
+5 AI developments worth your time today:
+
+1. OpenAI partners with Moonshot to strengthen ChatGPT safeguards against violence
+OpenAI and Moonshot have partnered to introduce in-chat warnings and temporary account pauses to help prevent violence-related harm on ChatGPT.
+Why it matters: The safety measures aim to strengthen safeguards against potential violence-related harm.
+Source: https://openai.com/index/violence-interventions-in-chatgpt
+
+2. Google Workspace adds Gemini Notebook usage metrics to Admin console
+Google Workspace administrators can now view Gemini Notebook adoption and usage metrics within the Admin console's Gemini reports dashboard. The update offers both organisation-level and user-level activity insights.
+Why it matters: Administrators gain direct visibility into organisation and user adoption of Gemini Notebook.
+Source: http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html
+
+3. ChatGPT introduces automated interventions for violent interest
+OpenAI detailed ChatGPT safeguards to intervene when conversations show persistent interest in violence. The controls include automated in-chat warnings, ending chats, and pausing account access.
+Why it matters: Testing showed a 43 percent decrease in messages indicating potential risk of harm to others.
+Source: https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations
+
+4. Former X product chief launches bot identification startup Foil
+A former product chief at X has launched a trust infrastructure startup named Foil. The company aims to help organisations distinguish between beneficial and malicious bots.
+Why it matters: The startup targets the growing integration of AI agents across digital networks.
+Source: https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/
+
+5. AI drug discovery startup Valkai reaches $1.5 billion valuation
+AI drug discovery startup Valkai announced a Series B funding round that values the company at $1.5 billion. Investors include Sequoia, Index, and a16z.
+Why it matters: The funding round places the two-year-old AI drug discovery firm at a unicorn valuation.
+Source: https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/
+
+AI-assisted, source-checked.
+
+#AI #ArtificialIntelligence #AINews

@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-10",
+ "edition": "evening",
+ "key": "2026-12-10-evening",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "OpenAI partners with Moonshot to strengthen ChatGPT safeguards against violence",
+   "summary": "OpenAI and Moonshot have partnered to introduce in-chat warnings and temporary account pauses to help prevent violence-related harm on ChatGPT.",
+   "why_it_matters": "The safety measures aim to strengthen safeguards against potential violence-related harm.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "id": 1,
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "canonical": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-09T18:00:00+00:00",
+   "score": 12.54
+  },
+  {
+   "headline": "Google Workspace adds Gemini Notebook usage metrics to Admin console",
+   "summary": "Google Workspace administrators can now view Gemini Notebook adoption and usage metrics within the Admin console's Gemini reports dashboard. The update offers both organisation-level and user-level activity insights.",
+   "why_it_matters": "Administrators gain direct visibility into organisation and user adoption of Gemini Notebook.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Google Workspace administrators can now access usage metrics for Gemini Notebook in the Gemini reports dashboard in the Admin console",
+   "id": 4,
+   "url": "http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html",
+   "canonical": "http://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html",
+   "source": "Google Workspace Updates",
+   "also": [],
+   "published": "2026-12-09T15:20:31.076000+00:00",
+   "score": 10.31
+  },
+  {
+   "headline": "ChatGPT introduces automated interventions for violent interest",
+   "summary": "OpenAI detailed ChatGPT safeguards to intervene when conversations show persistent interest in violence. The controls include automated in-chat warnings, ending chats, and pausing account access.",
+   "why_it_matters": "Testing showed a 43 percent decrease in messages indicating potential risk of harm to others.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\"",
+   "id": 7,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "canonical": "https://theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "source": "The Verge",
+   "also": [],
+   "published": "2026-12-09T23:19:04+00:00",
+   "score": 8.98
+  },
+  {
+   "headline": "Former X product chief launches bot identification startup Foil",
+   "summary": "A former product chief at X has launched a trust infrastructure startup named Foil. The company aims to help organisations distinguish between beneficial and malicious bots.",
+   "why_it_matters": "The startup targets the growing integration of AI agents across digital networks.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+   "id": 8,
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "canonical": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
+   "source": "TechCrunch",
+   "also": [],
+   "published": "2026-12-09T22:26:39+00:00",
+   "score": 8.91
+  },
+  {
+   "headline": "AI drug discovery startup Valkai reaches $1.5 billion valuation",
+   "summary": "AI drug discovery startup Valkai announced a Series B funding round that values the company at $1.5 billion. Investors include Sequoia, Index, and a16z.",
+   "why_it_matters": "The funding round places the two-year-old AI drug discovery firm at a unicorn valuation.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+   "id": 9,
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "canonical": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
+   "source": "TechCrunch",
+   "also": [],
+   "published": "2026-12-09T22:19:32+00:00",
+   "score": 8.9
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "OpenAI partners with Moonshot to strengthen ChatGPT safeguards against violence",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 2,
+   "headline": "Mazda and OpenAI explore AI agents for automotive design",
+   "problems": [
+    "second pass: not a confirmed fact: The source describes an exploratory initiative ('explore AI agents') rather than a fully completed or implemented event."
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 3,
+   "headline": "Google co-designs Policy Compass AI assistant for South Africa",
+   "problems": [
+    "second pass: not a confirmed fact: The source reports an ongoing project ('co-designing an AI assistant') rather than an established, launched product."
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 4,
+   "headline": "Google Workspace adds Gemini Notebook usage metrics to Admin console",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 5,
+   "headline": "AI Futures Project report details 2027 development forecast",
+   "problems": [
+    "hedged wording ('predicting'): not a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 6,
+   "headline": "Fundwell addresses scaling friction in financial tool suite",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'opinion')"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 7,
+   "headline": "ChatGPT introduces automated interventions for violent interest",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 8,
+   "headline": "Former X product chief launches bot identification startup Foil",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 9,
+   "headline": "AI drug discovery startup Valkai reaches $1.5 billion valuation",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  }
+ ],
+ "errors": [],
+ "notes": [],
+ "agent": {
+  "items": [
+   {
+    "score": 80,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 1,
+    "headline": "OpenAI partners with Moonshot to strengthen ChatGPT safeguards against violence",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 100,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 4,
+    "headline": "Google Workspace adds Gemini Notebook usage metrics to Admin console",
+    "article_note": "read",
+    "source": "Google Workspace Updates"
+   },
+   {
+    "score": 92,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 7,
+    "headline": "ChatGPT introduces automated interventions for violent interest",
+    "article_note": "read",
+    "source": "The Verge"
+   },
+   {
+    "score": 72,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 8,
+    "headline": "Former X product chief launches bot identification startup Foil",
+    "article_note": "read",
+    "source": "TechCrunch"
+   },
+   {
+    "score": 72,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 9,
+    "headline": "AI drug discovery startup Valkai reaches $1.5 billion valuation",
+    "article_note": "read",
+    "source": "TechCrunch"
+   }
+  ],
+  "score": 72,
+  "verdict": "review carefully"
+ },
+ "created": "2026-12-09T23:33:52.742169+00:00"
+}
