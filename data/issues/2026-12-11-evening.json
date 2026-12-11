@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-11",
+ "edition": "evening",
+ "key": "2026-12-11-evening",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "OpenAI pledges up to $100 million in loans for San Francisco housing projects",
+   "summary": "OpenAI will provide up to $100 million in loans to the Housing Accelerator Fund to enable stalled housing projects in San Francisco to begin construction.",
+   "why_it_matters": "It could accelerate affordable housing development in a city facing a housing shortage.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund.",
+   "id": 1,
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "canonical": "https://openai.com/index/investing-in-san-francisco-housing",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-10T15:00:00+00:00",
+   "score": 12.11
+  },
+  {
+   "headline": "OpenAI releases AI safety resources for human‑rights defenders on Human Rights Day",
+   "summary": "OpenAI provides guidance on account security, data management and reporting concerns for human‑rights defenders using AI.",
+   "why_it_matters": "Helps protect activists leveraging AI from security and privacy risks.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "OpenAI shares resources for human rights defenders who use AI.",
+   "id": 2,
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "canonical": "https://openai.com/index/honoring-human-rights-defenders",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-10T14:00:00+00:00",
+   "score": 12.02
+  },
+  {
+   "headline": "Google Sites now opens HTML files from Drive for direct editing",
+   "summary": "Users can open an HTML file in Google Drive with a single click to create a new private site draft in Google Sites, ready for customization and publishing.",
+   "why_it_matters": "Simplifies sharing AI‑generated dashboards and prototypes without converting files.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "You can now open HTML files stored in Google Drive directly in Google Sites on the web.",
+   "id": 3,
+   "url": "http://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html",
+   "canonical": "http://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html",
+   "source": "Google Workspace Updates",
+   "also": [],
+   "published": "2026-12-10T17:03:55.691000+00:00",
+   "score": 10.28
+  },
+  {
+   "headline": "Google Playground adds over 30 countries and 40 languages",
+   "summary": "The Playground service is now available in more than 30 additional countries and supports over 40 languages, letting users build and share browser games without code.",
+   "why_it_matters": "Broadens access to AI tools for developers worldwide.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Google Playground expands to 30+ new countries and 40+ languages.",
+   "id": 4,
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "canonical": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+   "source": "Google AI Blog",
+   "also": [],
+   "published": "2026-12-10T17:00:00+00:00",
+   "score": 10.27
+  },
+  {
+   "headline": "Google Drive now previews HTML files natively",
+   "summary": "Drive’s file previewer can render HTML files as interactive pages, allowing users to view, share and comment on AI‑generated artifacts without downloading.",
+   "why_it_matters": "Improves workflow for teams creating AI‑driven dashboards and reports.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "We’re introducing the ability to preview HTML (.html) files directly in Google Drive.",
+   "id": 5,
+   "url": "http://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html",
+   "canonical": "http://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html",
+   "source": "Google Workspace Updates",
+   "also": [],
+   "published": "2026-12-10T16:39:32.939000+00:00",
+   "score": 10.24
+  },
+  {
+   "headline": "Google partners with American Farm Bureau to support rural startups",
+   "summary": "Google collaborates with the American Farm Bureau Federation to provide backing, free training and direct feedback for rural startups and farmers.",
+   "why_it_matters": "Aims to boost agricultural innovation in U.S. farming communities.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+   "id": 6,
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "canonical": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+   "source": "Google AI Blog",
+   "also": [],
+   "published": "2026-12-10T16:00:00+00:00",
+   "score": 10.19
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "OpenAI pledges up to $100 million in loans for San Francisco housing projects",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 2,
+   "headline": "OpenAI releases AI safety resources for human‑rights defenders on Human Rights Day",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 3,
+   "headline": "Google Sites now opens HTML files from Drive for direct editing",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 4,
+   "headline": "Google Playground adds over 30 countries and 40 languages",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 5,
+   "headline": "Google Drive now previews HTML files natively",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 6,
+   "headline": "Google partners with American Farm Bureau to support rural startups",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 7,
+   "headline": "Nvidia stock retreats, erasing recent gains",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 8,
+   "headline": "New plugin lets Datasette run local LLMs like Qwen",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'opinion')"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 9,
+   "headline": "Jamf launches AI assistant on AWS for Apple device management",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  }
+ ],
+ "errors": [],
+ "notes": [],
+ "agent": {
+  "items": [
+   {
+    "score": 70,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 0
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "hedged wording"
+    ],
+    "id": 1,
+    "headline": "OpenAI pledges up to $100 million in loans for San Francisco housing projects",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 80,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 2,
+    "headline": "OpenAI releases AI safety resources for human‑rights defenders on Human Rights Day",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 100,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 3,
+    "headline": "Google Sites now opens HTML files from Drive for direct editing",
+    "article_note": "read",
+    "source": "Google Workspace Updates"
+   },
+   {
+    "score": 74,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 29,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "1 claim(s) only partly supported"
+    ],
+    "id": 4,
+    "headline": "Google Playground adds over 30 countries and 40 languages",
+    "article_note": "read",
+    "source": "Google AI Blog"
+   },
+   {
+    "score": 100,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 5,
+    "headline": "Google Drive now previews HTML files natively",
+    "article_note": "page blocked (could not read (HTTPError: HTTP Error 429: Too Many Requests)); audited against the publisher's own feed text",
+    "source": "Google Workspace Updates"
+   },
+   {
+    "score": 80,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 6,
+    "headline": "Google partners with American Farm Bureau to support rural startups",
+    "article_note": "read",
+    "source": "Google AI Blog"
+   }
+  ],
+  "score": 70,
+  "verdict": "review carefully"
+ },
+ "created": "2026-12-11T01:43:26.468221+00:00"
+}

@@ -1,0 +1,37 @@
+AI Daily Brief: Friday 11 December 2026 (Evening edition)
+
+6 AI developments worth your time today:
+
+1. OpenAI pledges up to $100 million in loans for San Francisco housing projects
+OpenAI will provide up to $100 million in loans to the Housing Accelerator Fund to enable stalled housing projects in San Francisco to begin construction.
+Why it matters: It could accelerate affordable housing development in a city facing a housing shortage.
+Source: https://openai.com/index/investing-in-san-francisco-housing
+
+2. OpenAI releases AI safety resources for human‑rights defenders on Human Rights Day
+OpenAI provides guidance on account security, data management and reporting concerns for human‑rights defenders using AI.
+Why it matters: Helps protect activists leveraging AI from security and privacy risks.
+Source: https://openai.com/index/honoring-human-rights-defenders
+
+3. Google Sites now opens HTML files from Drive for direct editing
+Users can open an HTML file in Google Drive with a single click to create a new private site draft in Google Sites, ready for customization and publishing.
+Why it matters: Simplifies sharing AI‑generated dashboards and prototypes without converting files.
+Source: http://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html
+
+4. Google Playground adds over 30 countries and 40 languages
+The Playground service is now available in more than 30 additional countries and supports over 40 languages, letting users build and share browser games without code.
+Why it matters: Broadens access to AI tools for developers worldwide.
+Source: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
+
+5. Google Drive now previews HTML files natively
+Drive’s file previewer can render HTML files as interactive pages, allowing users to view, share and comment on AI‑generated artifacts without downloading.
+Why it matters: Improves workflow for teams creating AI‑driven dashboards and reports.
+Source: http://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html
+
+6. Google partners with American Farm Bureau to support rural startups
+Google collaborates with the American Farm Bureau Federation to provide backing, free training and direct feedback for rural startups and farmers.
+Why it matters: Aims to boost agricultural innovation in U.S. farming communities.
+Source: https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/
+
+AI-assisted, source-checked.
+
+#AI #ArtificialIntelligence #AINews
