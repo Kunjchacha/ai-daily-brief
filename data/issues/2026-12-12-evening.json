@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-12",
+ "edition": "evening",
+ "key": "2026-12-12-evening",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "Mozilla discovers 146 Firefox bugs using GPT-6 Cyber",
+   "summary": "Mozilla has reported finding 146 Firefox bugs over roughly three weeks of testing with GPT-6 Cyber. Browser engineers evaluate the findings and review fixes before public release.",
+   "why_it_matters": "The testing demonstrates how automated tools are being used by engineers to identify software bugs.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.",
+   "id": 1,
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "canonical": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-11T00:00:00+00:00",
+   "score": 10.86
+  },
+  {
+   "headline": "Google SynthID Detector adds C2PA metadata detection",
+   "summary": "Google's SynthID Detector can now spot C2PA content credentials alongside its watermarking approach. This helps identify AI-generated or edited media and provides details on how it was produced.",
+   "why_it_matters": "SynthID Detector is expanding beyond its own watermarks to recognise standard C2PA credentials.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+   "id": 6,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "canonical": "https://theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "source": "The Verge",
+   "also": [],
+   "published": "2026-12-11T23:13:05+00:00",
+   "score": 8.79
+  },
+  {
+   "headline": "SpaceX builds 64-foot wall around data centre",
+   "summary": "SpaceX is constructing a 64-foot wall around its Colossus data center. The facility has faced lawsuits alleging that it is a noise nuisance.",
+   "why_it_matters": "SpaceX is taking physical infrastructure measures to address noise complaints and legal challenges.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances.",
+   "id": 7,
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "canonical": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+   "source": "TechCrunch",
+   "also": [],
+   "published": "2026-12-11T20:57:05+00:00",
+   "score": 8.6
+  },
+  {
+   "headline": "OpenAI launches GPT-6.3 Astra with direct audio and video processing",
+   "summary": "OpenAI has begun rolling out GPT-6.3 Astra, a flagship model capable of natively understanding audio and video. It processes these inputs directly rather than converting them into still images and transcripts.",
+   "why_it_matters": "The model processes audio and visual inputs directly without relying on intermediate conversion tools.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
+   "id": 8,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "canonical": "https://theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "source": "The Verge",
+   "also": [],
+   "published": "2026-12-11T19:00:00+00:00",
+   "score": 8.44
+  },
+  {
+   "headline": "Google launches plugins for Gemini app",
+   "summary": "Google is introducing plugins in the Gemini app to bundle skills and connected apps across categories like Productivity, Travel, and Business. The features are available to users aged 18 and older.",
+   "why_it_matters": "Gemini users can now integrate curated bundles of apps and skills directly into chat using @ mentions.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Plugins are rolling out in the Gemini app to help students, teachers, and other professionals set up useful skills and discover relevant apps for topics they care about.",
+   "id": 9,
+   "url": "http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+   "canonical": "http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+   "source": "Google Workspace Updates",
+   "also": [],
+   "published": "2026-12-10T16:36:31.914000+00:00",
+   "score": 8.24
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "Mozilla discovers 146 Firefox bugs using GPT-6 Cyber",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 2,
+   "headline": "Datasette GraphQL plugin adds Datasette Agent support",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'opinion')"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 3,
+   "headline": "Google Workspace expands Gemini tools and language support",
+   "problems": [
+    "second pass: The draft incorrectly states language support expanded to 25 and 28 languages for Sheets canvas and Google Meet automate"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 5,
+   "headline": "Hyprlabs works on shape-shifting delivery robot",
+   "problems": [
+    "second pass: not a confirmed fact: The source reports that Hyprlabs 'says it's committed' to a business model that eliminates delivery fees, making the fee"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 6,
+   "headline": "Google SynthID Detector adds C2PA metadata detection",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 7,
+   "headline": "SpaceX builds 64-foot wall around data centre",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 8,
+   "headline": "OpenAI launches GPT-6.3 Astra with direct audio and video processing",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 9,
+   "headline": "Google launches plugins for Gemini app",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "story 4 skipped by the writer: source text too thin"
+ ],
+ "agent": {
+  "items": [
+   {
+    "score": 80,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 1,
+    "headline": "Mozilla discovers 146 Firefox bugs using GPT-6 Cyber",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 92,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 6,
+    "headline": "Google SynthID Detector adds C2PA metadata detection",
+    "article_note": "read",
+    "source": "The Verge"
+   },
+   {
+    "score": 60,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 23,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "2 claim(s) only partly supported"
+    ],
+    "id": 7,
+    "headline": "SpaceX builds 64-foot wall around data centre",
+    "article_note": "read",
+    "source": "TechCrunch"
+   },
+   {
+    "score": 92,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 8,
+    "headline": "OpenAI launches GPT-6.3 Astra with direct audio and video processing",
+    "article_note": "read",
+    "source": "The Verge"
+   },
+   {
+    "score": 100,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 9,
+    "headline": "Google launches plugins for Gemini app",
+    "article_note": "read",
+    "source": "Google Workspace Updates"
+   }
+  ],
+  "score": 60,
+  "verdict": "skip today"
+ },
+ "created": "2026-12-12T01:42:07.593549+00:00"
+}

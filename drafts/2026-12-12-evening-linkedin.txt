@@ -1,0 +1,32 @@
+AI Daily Brief: Saturday 12 December 2026 (Evening edition)
+
+5 AI developments worth your time today:
+
+1. Mozilla discovers 146 Firefox bugs using GPT-6 Cyber
+Mozilla has reported finding 146 Firefox bugs over roughly three weeks of testing with GPT-6 Cyber. Browser engineers evaluate the findings and review fixes before public release.
+Why it matters: The testing demonstrates how automated tools are being used by engineers to identify software bugs.
+Source: https://openai.com/business/customer-stories/mozilla-firefox-security
+
+2. Google SynthID Detector adds C2PA metadata detection
+Google's SynthID Detector can now spot C2PA content credentials alongside its watermarking approach. This helps identify AI-generated or edited media and provides details on how it was produced.
+Why it matters: SynthID Detector is expanding beyond its own watermarks to recognise standard C2PA credentials.
+Source: https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
+
+3. SpaceX builds 64-foot wall around data centre
+SpaceX is constructing a 64-foot wall around its Colossus data center. The facility has faced lawsuits alleging that it is a noise nuisance.
+Why it matters: SpaceX is taking physical infrastructure measures to address noise complaints and legal challenges.
+Source: https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
+
+4. OpenAI launches GPT-6.3 Astra with direct audio and video processing
+OpenAI has begun rolling out GPT-6.3 Astra, a flagship model capable of natively understanding audio and video. It processes these inputs directly rather than converting them into still images and transcripts.
+Why it matters: The model processes audio and visual inputs directly without relying on intermediate conversion tools.
+Source: https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
+
+5. Google launches plugins for Gemini app
+Google is introducing plugins in the Gemini app to bundle skills and connected apps across categories like Productivity, Travel, and Business. The features are available to users aged 18 and older.
+Why it matters: Gemini users can now integrate curated bundles of apps and skills directly into chat using @ mentions.
+Source: http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html
+
+AI-assisted, source-checked.
+
+#AI #ArtificialIntelligence #AINews
