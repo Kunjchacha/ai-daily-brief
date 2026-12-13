@@ -1,0 +1,15 @@
+23,419 GitHub stars in 11 days. What is wrong-nebula/sculta?
+
+A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+
+Language: Rust. Licence: GPL-3.0. Created 11 days ago.
+
+Takeaway: Stars show popularity, not quality. Read the licence and the code before you rely on it.
+
+Would you run it? What would you check first?
+
+Source: https://github.com/wrong-nebula/sculta
+
+AI Daily Brief · Open-source spotlight · AI-assisted, source-checked.
+
+#AI #OpenSource #GitHub

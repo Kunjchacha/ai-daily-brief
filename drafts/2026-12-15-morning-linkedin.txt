@@ -1,0 +1,13 @@
+1,600 papers listing cs.AI were submitted to arXiv in the week to 06 Dec, up 10% on the week before.
+
+Counting papers shows volume, not progress.
+
+Swipe for the chart and how to read it.
+
+What would you like us to chart next?
+
+Source: https://arxiv.org/list/cs.AI/recent
+
+AI Daily Brief · Chart · AI-assisted, source-checked.
+
+#AI #DataViz #OpenData

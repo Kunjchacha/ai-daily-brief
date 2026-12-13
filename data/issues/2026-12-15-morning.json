@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-15",
+ "edition": "morning",
+ "key": "2026-12-15-morning",
+ "format": "chart",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "AI papers submitted to arXiv each week",
+   "hook": "1,600 papers listing cs.AI were submitted to arXiv in the week to 06 Dec, up 10% on the week before.",
+   "points": [
+    "Counting papers shows volume, not progress."
+   ],
+   "takeaway": "",
+   "ask": "What would you like us to chart next?",
+   "summary": "Counting papers shows volume, not progress.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "arXiv",
+   "url": "https://arxiv.org/list/cs.AI/recent",
+   "evidence_quote": "",
+   "kind": "data",
+   "mode": "data",
+   "published": null,
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": "chart-arxiv",
+   "take": "",
+   "checks": [
+    "every number comes straight from the arXiv API: Source: arXiv API, fetched 14 Dec 2026, 05:26 IST.",
+    "the headline is a template filled with those numbers, not written by an AI",
+    "the chart says what it does not show"
+   ],
+   "slides": [
+    {
+     "kicker": "Chart",
+     "title": "AI papers submitted to arXiv each week",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 450\" width=\"900\" height=\"450\" font-family=\"Helvetica Neue,Helvetica,Arial,sans-serif\"><line x1=\"20\" y1=\"380\" x2=\"880\" y2=\"380\" stroke=\"#2B4A66\" stroke-width=\"3\"/><polyline fill=\"none\" stroke=\"#FBBF24\" stroke-width=\"6\" points=\"30,74 150,111 270,121 390,111 510,167 630,110 750,99 870,70\"/><circle cx=\"30\" cy=\"74\" r=\"9\" fill=\"#FBBF24\"/><text x=\"30\" y=\"54\" font-size=\"24\" fill=\"#E2E8F0\" text-anchor=\"middle\">1,580</text><text x=\"30\" y=\"420\" font-size=\"22\" fill=\"#94A3B8\" text-anchor=\"middle\">18 Oct</text><circle cx=\"150\" cy=\"111\" r=\"9\" fill=\"#FBBF24\"/><text x=\"150\" y=\"91\" font-size=\"24\" fill=\"#E2E8F0\" text-anchor=\"middle\">1,389</text><text x=\"150\" y=\"420\" font-size=\"22\" fill=\"#94A3B8\" text-anchor=\"middle\">25 Oct</text><circle cx=\"270\" cy=\"121\" r=\"9\" fill=\"#FBBF24\"/><text x=\"270\" y=\"101\" font-size=\"24\" fill=\"#E2E8F0\" text-anchor=\"middle\">1,338</text><text x=\"270\" y=\"420\" font-size=\"22\" fill=\"#94A3B8\" text-anchor=\"middle\">01 Nov</text><circle cx=\"390\" cy=\"111\" r=\"9\" fill=\"#FBBF24\"/><text x=\"390\" y=\"91\" font-size=\"24\" fill=\"#E2E8F0\" text-anchor=\"middle\">1,388</text><text x=\"390\" y=\"420\" font-size=\"22\" fill=\"#94A3B8\" text-anchor=\"middle\">08 Nov</text><circle cx=\"510\" cy=\"167\" r=\"9\" fill=\"#FBBF24\"/><text x=\"510\" y=\"147\" font-size=\"24\" fill=\"#E2E8F0\" text-anchor=\"middle\">1,100</text><text x=\"510\" y=\"420\" font-size=\"22\" fill=\"#94A3B8\" text-anchor=\"middle\">15 Nov</text><circle cx=\"630\" cy=\"110\" r=\"9\" fill=\"#FBBF24\"/><text x=\"630\" y=\"90\" font-size=\"24\" fill=\"#E2E8F0\" text-anchor=\"middle\">1,392</text><text x=\"630\" y=\"420\" font-size=\"22\" fill=\"#94A3B8\" text-anchor=\"middle\">22 Nov</text><circle cx=\"750\" cy=\"99\" r=\"9\" fill=\"#FBBF24\"/><text x=\"750\" y=\"79\" font-size=\"24\" fill=\"#E2E8F0\" text-anchor=\"middle\">1,452</text><text x=\"750\" y=\"420\" font-size=\"22\" fill=\"#94A3B8\" text-anchor=\"middle\">29 Nov</text><circle cx=\"870\" cy=\"70\" r=\"9\" fill=\"#FBBF24\"/><text x=\"870\" y=\"50\" font-size=\"24\" fill=\"#E2E8F0\" text-anchor=\"middle\">1,600</text><text x=\"870\" y=\"420\" font-size=\"22\" fill=\"#94A3B8\" text-anchor=\"middle\">06 Dec</text></svg>"
+    },
+    {
+     "kicker": "How to read it",
+     "title": "What it shows, and what it does not",
+     "compare": true,
+     "left": {
+      "head": "Shows",
+      "items": [
+       "Papers submitted in each of the last 8 complete weeks (to the Sunday shown) that list cs.AI as a category"
+      ]
+     },
+     "right": {
+      "head": "Does not show",
+      "items": [
+       "Paper quality or importance",
+       "Papers in other categories, and cross-listed papers are counted once under this query"
+      ]
+     }
+    }
+   ],
+   "source_note": "Source: arXiv API, fetched 14 Dec 2026, 05:26 IST."
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-13T23:56:04.891243+00:00"
+}

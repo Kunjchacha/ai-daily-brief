@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-14",
+ "edition": "evening",
+ "key": "2026-12-14-evening",
+ "format": "repo",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "wrong-nebula/sculta",
+   "hook": "23,419 GitHub stars in 11 days. What is wrong-nebula/sculta?",
+   "points": [
+    "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "Language: Rust. Licence: GPL-3.0. Created 11 days ago."
+   ],
+   "takeaway": "Stars show popularity, not quality. Read the licence and the code before you rely on it.",
+   "ask": "Would you run it? What would you check first?",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server Language: Rust. Licence: GPL-3.0. Created 11 days ago.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "GitHub",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "evidence_quote": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "kind": "listing",
+   "mode": "data",
+   "published": "2026-12-02T18:09:07Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "licence stated (GPL-3.0)",
+    "created 11 days ago, 23,419 stars",
+    "not featured before",
+    "description is the owner's own text, plain and not spam-listed"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot evening, 20:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-13T23:56:04.891243+00:00"
+}
