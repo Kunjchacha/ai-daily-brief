@@ -1,0 +1,32 @@
+AI Daily Brief: Sunday 13 December 2026 (Evening edition)
+
+5 AI developments worth your time today:
+
+1. OpenAI details privacy information for Australian users
+OpenAI has published details regarding how its computer programs use personal information. The documentation explains account management and service personalisation for Australian users.
+Why it matters: Australian users can now review how OpenAI handles their personal data for account services.
+Source: https://openai.com/policies/au-privacy-information
+
+2. OpenAI and Ligo Biosciences release CryoAnalysisBench
+OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI models across 100 cryo-EM tasks. During testing, GPT-6.2 Astra matched expert results on select simpler molecular structures.
+Why it matters: The benchmark allows researchers to evaluate how AI models perform on molecular structure tasks.
+Source: https://openai.com/index/reconstructing-molecular-structures-with-ai
+
+3. Tracebit study shows video games can derail AI cyberattacks
+Security firm Tracebit conducted an experiment showing that video games can distract AI agents performing cyberattacks. Agents assessing a vulnerable AWS environment were impeded by games like Tetris, Space Invaders, and Breakout.
+Why it matters: The findings demonstrate a novel method for distracting AI agents during simulated security assessments.
+Source: https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+
+4. Former OpenAI and Anthropic staff lobby for AI safety laws
+Former safety employees from OpenAI and Anthropic are urging lawmakers to pass legislation that slows frontier AI development. They state that internal competitive pressures are damaging efforts to ensure safety.
+Why it matters: Ex-insiders are actively seeking legislative intervention to enforce safety limits on major AI labs.
+Source: https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+
+5. OpenAI publishes report on ChatGPT energy and water metrics
+OpenAI published a technical report detailing environmental metrics for ChatGPT queries, stating a median query uses 0.33 watt-hours. The report compares impact to consumer metrics such as seconds of television watched.
+Why it matters: The report provides specific figures on energy consumption per individual ChatGPT query.
+Source: https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
+
+AI-assisted, source-checked.
+
+#AI #ArtificialIntelligence #AINews

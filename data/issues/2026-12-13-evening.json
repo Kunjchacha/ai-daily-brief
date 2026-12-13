@@ -1,0 +1,260 @@
+{
+ "date": "2026-12-13",
+ "edition": "evening",
+ "key": "2026-12-13-evening",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "OpenAI details privacy information for Australian users",
+   "summary": "OpenAI has published details regarding how its computer programs use personal information. The documentation explains account management and service personalisation for Australian users.",
+   "why_it_matters": "Australian users can now review how OpenAI handles their personal data for account services.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "id": 1,
+   "url": "https://openai.com/policies/au-privacy-information",
+   "canonical": "https://openai.com/policies/au-privacy-information",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-10T12:00:00+00:00",
+   "score": 11.12
+  },
+  {
+   "headline": "OpenAI and Ligo Biosciences release CryoAnalysisBench",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI models across 100 cryo-EM tasks. During testing, GPT-6.2 Astra matched expert results on select simpler molecular structures.",
+   "why_it_matters": "The benchmark allows researchers to evaluate how AI models perform on molecular structure tasks.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks.",
+   "id": 2,
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "canonical": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-10T08:00:00+00:00",
+   "score": 10.99
+  },
+  {
+   "headline": "Tracebit study shows video games can derail AI cyberattacks",
+   "summary": "Security firm Tracebit conducted an experiment showing that video games can distract AI agents performing cyberattacks. Agents assessing a vulnerable AWS environment were impeded by games like Tetris, Space Invaders, and Breakout.",
+   "why_it_matters": "The findings demonstrate a novel method for distracting AI agents during simulated security assessments.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
+   "id": 6,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "canonical": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "source": "The Verge",
+   "also": [],
+   "published": "2026-12-12T19:13:02+00:00",
+   "score": 8.84
+  },
+  {
+   "headline": "Former OpenAI and Anthropic staff lobby for AI safety laws",
+   "summary": "Former safety employees from OpenAI and Anthropic are urging lawmakers to pass legislation that slows frontier AI development. They state that internal competitive pressures are damaging efforts to ensure safety.",
+   "why_it_matters": "Ex-insiders are actively seeking legislative intervention to enforce safety limits on major AI labs.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development",
+   "id": 7,
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "canonical": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+   "source": "TechCrunch",
+   "also": [],
+   "published": "2026-12-12T18:00:00+00:00",
+   "score": 8.8
+  },
+  {
+   "headline": "OpenAI publishes report on ChatGPT energy and water metrics",
+   "summary": "OpenAI published a technical report detailing environmental metrics for ChatGPT queries, stating a median query uses 0.33 watt-hours. The report compares impact to consumer metrics such as seconds of television watched.",
+   "why_it_matters": "The report provides specific figures on energy consumption per individual ChatGPT query.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy",
+   "id": 8,
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "canonical": "https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "source": "The Verge",
+   "also": [],
+   "published": "2026-12-12T17:24:57+00:00",
+   "score": 8.78
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "OpenAI details privacy information for Australian users",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 2,
+   "headline": "OpenAI and Ligo Biosciences release CryoAnalysisBench",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 3,
+   "headline": "Datasette-GraphQL plugin adds Datasette Agent integration",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'opinion')"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 4,
+   "headline": "Google Workspace updates Classroom, Sheets, Pics and Meet",
+   "problems": [
+    "second pass: The source does not mention Google Meet or note-taking expanding to 25 languages."
+   ],
+   "warnings": [
+    "link HTTP 429 (not verifiable, kept)"
+   ],
+   "status": "dropped"
+  },
+  {
+   "id": 6,
+   "headline": "Tracebit study shows video games can derail AI cyberattacks",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 7,
+   "headline": "Former OpenAI and Anthropic staff lobby for AI safety laws",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 8,
+   "headline": "OpenAI publishes report on ChatGPT energy and water metrics",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 9,
+   "headline": "Datasette-llama-server plugin enables local LLM integration",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'opinion')"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "quiet news period: widened the window to 96 hours",
+  "story 5 skipped by the writer: source text too thin"
+ ],
+ "agent": {
+  "items": [
+   {
+    "score": 75,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 20,
+     "fresh": 5,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 1,
+    "headline": "OpenAI details privacy information for Australian users",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 69,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 29,
+     "source": 20,
+     "fresh": 5,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "1 claim(s) only partly supported"
+    ],
+    "id": 2,
+    "headline": "OpenAI and Ligo Biosciences release CryoAnalysisBench",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 92,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 6,
+    "headline": "Tracebit study shows video games can derail AI cyberattacks",
+    "article_note": "read",
+    "source": "The Verge"
+   },
+   {
+    "score": 72,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 7,
+    "headline": "Former OpenAI and Anthropic staff lobby for AI safety laws",
+    "article_note": "read",
+    "source": "TechCrunch"
+   },
+   {
+    "score": 92,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 8,
+    "headline": "OpenAI publishes report on ChatGPT energy and water metrics",
+    "article_note": "read",
+    "source": "The Verge"
+   }
+  ],
+  "score": 69,
+  "verdict": "skip today"
+ },
+ "created": "2026-12-13T00:19:10.865557+00:00"
+}
