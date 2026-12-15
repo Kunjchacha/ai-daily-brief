@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-15",
+ "edition": "evening",
+ "key": "2026-12-15-evening",
+ "format": "model",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "hook": "11,152,849 downloads in the last 30 days, and trending on Hugging Face right now: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF.",
+   "points": [
+    "An image-text-to-text model, published on Hugging Face under the Apache-2.0 licence.",
+    "11,152,849 downloads in the last 30 days and 3,661 likes."
+   ],
+   "takeaway": "Trending means popular, not proven. Read the model card and the licence first.",
+   "ask": "Would you try it? What would you test it on?",
+   "summary": "An image-text-to-text model, published on Hugging Face under the Apache-2.0 licence. 11,152,849 downloads in the last 30 days and 3,661 likes.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "evidence_quote": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF | image-text-to-text | license:Apache-2.0",
+   "kind": "listing",
+   "mode": "data",
+   "published": "2026-12-04T06:23:33.000Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "licence stated (Apache-2.0)",
+    "11,152,849 downloads (last 30 days)",
+    "on the site's own trending list",
+    "not featured before"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot evening, 20:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-15T05:23:52.192572+00:00"
+}
