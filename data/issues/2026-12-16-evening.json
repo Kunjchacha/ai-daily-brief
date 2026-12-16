@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-16",
+ "edition": "evening",
+ "key": "2026-12-16-evening",
+ "format": "repo",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "walidboulanouar/freefall",
+   "hook": "8,593 GitHub stars in 1 day. What is walidboulanouar/freefall?",
+   "points": [
+    "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "Language: Python. Licence: MIT. Created 1 day ago."
+   ],
+   "takeaway": "Stars show popularity, not quality. Read the licence and the code before you rely on it.",
+   "ask": "Would you run it? What would you check first?",
+   "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. Language: Python. Licence: MIT. Created 1 day ago.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "GitHub",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "evidence_quote": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "kind": "listing",
+   "mode": "data",
+   "published": "2026-12-15T00:03:35Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "licence stated (MIT)",
+    "created 1 days ago, 8,593 stars",
+    "not featured before",
+    "description is the owner's own text, plain and not spam-listed"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot evening, 20:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-16T03:49:18.756926+00:00"
+}
