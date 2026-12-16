@@ -1,0 +1,32 @@
+AI Daily Brief: Thursday 17 December 2026 (Evening edition)
+
+5 AI developments worth your time today:
+
+1. Deutsche Telekom uses OpenAI models for call translation
+Deutsche Telekom is using OpenAI models and Codex to integrate real-time AI translation into phone calls. The technology aims to break language barriers and speed up innovation.
+Why it matters: Real-time AI translation is being directly integrated into standard voice communication networks.
+Source: https://openai.com/business/customer-stories/deutsche-telekom-iaw
+
+2. Google includes Gemini agent in Google Workspace Business plans
+Google is adding the Gemini for business assistant to eligible Google Workspace Business plans. The update brings the Gemini agent to web, mobile, and Workspace apps for tasks such as Deep Research and document creation.
+Why it matters: Businesses using standard Workspace plans now gain direct access to built-in AI agents across their daily apps.
+Source: http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html
+
+3. Google Chat API adds real-time streaming and sessions for AI agents
+Enhancements to the Google Chat API allow developers to create AI agents featuring real-time message streaming and organized conversation sessions. The features support live progress updates and multi-turn task threads across web, Android, and iOS.
+Why it matters: Developers can now build more interactive, transparent AI agents within Google Chat environments.
+Source: http://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html
+
+4. Cloudflare report finds internet bots outnumber human users
+A yearly review by global internet firm Cloudflare reveals that automated bots now outnumber human users online for the first time.
+Why it matters: Automated traffic has officially surpassed human activity across global internet networks.
+Source: https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/
+
+5. Gartner names hybrid computing top trend as IT leaders reassess cloud strategy
+Enterprise IT leaders are reconsidering the cloud-first approach to keep business-critical systems closer to home. Research firm Gartner has designated hybrid computing as the top trend reshaping enterprise IT.
+Why it matters: Enterprise IT strategies are shifting from pure cloud adoption back toward hybrid infrastructures for AI and critical systems.
+Source: https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/
+
+AI-assisted, source-checked.
+
+#AI #ArtificialIntelligence #AINews

@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-18",
+ "edition": "morning",
+ "key": "2026-12-18-morning",
+ "format": "paper",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "360°-JEPA: Latent Prediction Is All You Need",
+   "hook": "A new AI paper is getting attention: 360°-JEPA: Latent Prediction Is All You Need",
+   "points": [
+    "The authors adapt unmodified visual encoders to unlabeled 360° panoramas by training them to predict momentum‑teacher representations along aligned physical rays, using either continuous embeddings or learned prototype distributions. They report that a single pass over 85k panoramas takes 1.5 GPU‑hours, leaves inference cost unchanged, more than doubles polar semantic retention, boosts depth accuracy by over 10 points on DINOv3‑L, and scales across many backbones to virtually close the orientation gap.",
+    "The authors report: \"One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L.\""
+   ],
+   "takeaway": "These are the authors' own claims, and a preprint may not have been peer reviewed yet.",
+   "ask": "Does this match what you see in practice?",
+   "summary": "The authors adapt unmodified visual encoders to unlabeled 360° panoramas by training them to predict momentum‑teacher representations along aligned physical rays, using either continuous embeddings or learned prototype distributions. They report that a single pass over 85k panoramas takes 1.5 GPU‑hours, leaves inference cost unchanged, more than doubles polar semantic retention, boosts depth accuracy by over 10 points on DINOv3‑L, and scales across many backbones to virtually close the orientation gap. The authors report: \"One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L.\"",
+   "details": "",
+   "why_it_matters": "",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.22573",
+   "evidence_quote": "One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L.",
+   "kind": "research",
+   "mode": "llm",
+   "published": "2026-12-14T00:00:00.000Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "summary checked against the abstract: the quote below is a word-for-word match",
+    "every number in the summary appears in the abstract",
+    "216 upvotes on Hugging Face Daily Papers",
+    "labelled as the authors' own claims, not independently verified"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-16T19:00:52.929210+00:00"
+}

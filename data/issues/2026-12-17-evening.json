@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-17",
+ "edition": "evening",
+ "key": "2026-12-17-evening",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "Deutsche Telekom uses OpenAI models for call translation",
+   "summary": "Deutsche Telekom is using OpenAI models and Codex to integrate real-time AI translation into phone calls. The technology aims to break language barriers and speed up innovation.",
+   "why_it_matters": "Real-time AI translation is being directly integrated into standard voice communication networks.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls",
+   "id": 1,
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "canonical": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-16T00:00:00+00:00",
+   "score": 11.42
+  },
+  {
+   "headline": "Google includes Gemini agent in Google Workspace Business plans",
+   "summary": "Google is adding the Gemini for business assistant to eligible Google Workspace Business plans. The update brings the Gemini agent to web, mobile, and Workspace apps for tasks such as Deep Research and document creation.",
+   "why_it_matters": "Businesses using standard Workspace plans now gain direct access to built-in AI agents across their daily apps.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "We’re now including Gemini for business, Google’s AI assistant and agent for multi-step work with business privacy and admin controls, in eligible Google Workspace Business plans.",
+   "id": 3,
+   "url": "http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+   "canonical": "http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+   "source": "Google Workspace Updates",
+   "also": [],
+   "published": "2026-12-16T17:36:05.685000+00:00",
+   "score": 10.88
+  },
+  {
+   "headline": "Google Chat API adds real-time streaming and sessions for AI agents",
+   "summary": "Enhancements to the Google Chat API allow developers to create AI agents featuring real-time message streaming and organized conversation sessions. The features support live progress updates and multi-turn task threads across web, Android, and iOS.",
+   "why_it_matters": "Developers can now build more interactive, transparent AI agents within Google Chat environments.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "With enhancements to the Google Chat API, developers can now build AI agents in Google Chat using real-time message streaming and conversation sessions",
+   "id": 4,
+   "url": "http://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html",
+   "canonical": "http://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html",
+   "source": "Google Workspace Updates",
+   "also": [],
+   "published": "2026-12-16T16:23:16.155000+00:00",
+   "score": 10.78
+  },
+  {
+   "headline": "Cloudflare report finds internet bots outnumber human users",
+   "summary": "A yearly review by global internet firm Cloudflare reveals that automated bots now outnumber human users online for the first time.",
+   "why_it_matters": "Automated traffic has officially surpassed human activity across global internet networks.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "That might be because bots now outnumber humans for the first time.",
+   "id": 5,
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "canonical": "https://technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+   "source": "MIT Technology Review",
+   "also": [],
+   "published": "2026-12-16T14:00:00+00:00",
+   "score": 10.58
+  },
+  {
+   "headline": "Gartner names hybrid computing top trend as IT leaders reassess cloud strategy",
+   "summary": "Enterprise IT leaders are reconsidering the cloud-first approach to keep business-critical systems closer to home. Research firm Gartner has designated hybrid computing as the top trend reshaping enterprise IT.",
+   "why_it_matters": "Enterprise IT strategies are shifting from pure cloud adoption back toward hybrid infrastructures for AI and critical systems.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "Gartner has named hybrid computing the top trend reshaping",
+   "id": 6,
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "canonical": "https://technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+   "source": "MIT Technology Review",
+   "also": [],
+   "published": "2026-12-16T13:30:00+00:00",
+   "score": 10.54
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "Deutsche Telekom uses OpenAI models for call translation",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 2,
+   "headline": "Brex tests Daybreak for application security reviews",
+   "problems": [
+    "second pass: Specific Brex claims supported, but broader industry claim not in source."
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 3,
+   "headline": "Google includes Gemini agent in Google Workspace Business plans",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 4,
+   "headline": "Google Chat API adds real-time streaming and sessions for AI agents",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 5,
+   "headline": "Cloudflare report finds internet bots outnumber human users",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 6,
+   "headline": "Gartner names hybrid computing top trend as IT leaders reassess cloud strategy",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 7,
+   "headline": "Adobe introduces setting to disable generative AI in Photoshop and Lightroom",
+   "problems": [
+    "second pass: Adobe-specific claims supported; broader industry claim unsupported."
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 8,
+   "headline": "Datasette Agent plugin launched using Fly Sprites for code sandboxing",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'opinion')"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 9,
+   "headline": "Meta rolls out Muse beta feature on AI smart glasses in the US",
+   "problems": [
+    "names not in source: States, United"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  }
+ ],
+ "errors": [],
+ "notes": [],
+ "agent": {
+  "items": [
+   {
+    "score": 74,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 29,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "1 claim(s) only partly supported"
+    ],
+    "id": 1,
+    "headline": "Deutsche Telekom uses OpenAI models for call translation",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 100,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 3,
+    "headline": "Google includes Gemini agent in Google Workspace Business plans",
+    "article_note": "read",
+    "source": "Google Workspace Updates"
+   },
+   {
+    "score": 100,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 4,
+    "headline": "Google Chat API adds real-time streaming and sessions for AI agents",
+    "article_note": "read",
+    "source": "Google Workspace Updates"
+   },
+   {
+    "score": 92,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 5,
+    "headline": "Cloudflare report finds internet bots outnumber human users",
+    "article_note": "read",
+    "source": "MIT Technology Review"
+   },
+   {
+    "score": 86,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 29,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "1 claim(s) only partly supported"
+    ],
+    "id": 6,
+    "headline": "Gartner names hybrid computing top trend as IT leaders reassess cloud strategy",
+    "article_note": "read",
+    "source": "MIT Technology Review"
+   }
+  ],
+  "score": 74,
+  "verdict": "review carefully"
+ },
+ "created": "2026-12-16T19:00:52.933449+00:00"
+}
