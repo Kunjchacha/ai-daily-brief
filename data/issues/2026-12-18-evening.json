@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-18",
+ "edition": "evening",
+ "key": "2026-12-18-evening",
+ "format": "repo",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "HKUDS/Game-Anything",
+   "hook": "8,342 GitHub stars in 12 days. What is HKUDS/Game-Anything?",
+   "points": [
+    "Game-Anything: Play Games. Learn Anything",
+    "Language: JavaScript. Licence: MIT. Created 12 days ago."
+   ],
+   "takeaway": "Stars show popularity, not quality. Read the licence and the code before you rely on it.",
+   "ask": "Would you run it? What would you check first?",
+   "summary": "Game-Anything: Play Games. Learn Anything Language: JavaScript. Licence: MIT. Created 12 days ago.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "GitHub",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "evidence_quote": "Game-Anything: Play Games. Learn Anything",
+   "kind": "listing",
+   "mode": "data",
+   "published": "2026-12-06T05:12:35Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "licence stated (MIT)",
+    "created 12 days ago, 8,342 stars",
+    "not featured before",
+    "description is the owner's own text, plain and not spam-listed"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot evening, 20:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-18T15:09:38.458901+00:00"
+}
