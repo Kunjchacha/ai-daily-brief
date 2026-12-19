@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-19",
+ "edition": "evening",
+ "key": "2026-12-19-evening",
+ "format": "model",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "hook": "110,420 downloads in the last 30 days, and trending on Hugging Face right now: deepseek-ai/DeepSeek-V4.1-Flash-1214.",
+   "points": [
+    "An image-text-to-text model, published on Hugging Face under the MIT licence.",
+    "110,420 downloads in the last 30 days and 3,956 likes."
+   ],
+   "takeaway": "Trending means popular, not proven. Read the model card and the licence first.",
+   "ask": "Would you try it? What would you test it on?",
+   "summary": "An image-text-to-text model, published on Hugging Face under the MIT licence. 110,420 downloads in the last 30 days and 3,956 likes.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "evidence_quote": "deepseek-ai/DeepSeek-V4.1-Flash-1214 | image-text-to-text | license:MIT",
+   "kind": "listing",
+   "mode": "data",
+   "published": "2026-12-12T15:40:56.000Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "licence stated (MIT)",
+    "110,420 downloads (last 30 days)",
+    "on the site's own trending list",
+    "not featured before"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot evening, 20:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-19T14:24:46.479809+00:00"
+}
