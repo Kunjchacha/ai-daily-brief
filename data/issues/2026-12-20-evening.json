@@ -1,0 +1,321 @@
+{
+ "date": "2026-12-20",
+ "edition": "evening",
+ "key": "2026-12-20-evening",
+ "status": "ready_for_review",
+ "mode": "extractive",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 1,
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "canonical": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-18T11:30:00+00:00",
+   "score": 11.4
+  },
+  {
+   "headline": "How we built Intelligent UI in ChatGPT",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 2,
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "canonical": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-18T08:00:00+00:00",
+   "score": 11.29
+  },
+  {
+   "headline": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent",
+   "summary": "A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on...",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 3,
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "canonical": "https://simonwillison.net/2026/Dec/19/datasette-io",
+   "source": "Simon Willison",
+   "also": [],
+   "published": "2026-12-19T23:56:01+00:00",
+   "score": 10.54
+  },
+  {
+   "headline": "More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook",
+   "summary": "Gemini Notebook is expanding Studio artifacts with an immersive format in beta for Audio Overviews and a new comic creation experience powered by Nano Banana 3. Both updates support different ways for people to process complex information.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 4,
+   "url": "http://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+   "canonical": "http://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+   "source": "Google Workspace Updates",
+   "also": [],
+   "published": "2026-12-18T22:14:01.686000+00:00",
+   "score": 9.74
+  },
+  {
+   "headline": "New Workspace MCP and CLI updates and Workspace Studio approval controls",
+   "summary": "We’re expanding the Google Workspace Model Context Protocol (MCP) toolset and Workspace CLI commands across Google Tasks and Chat, and giving users new visibility and control in Workspace Studio over third-party AI agents using MCP and CLI. New Workspace MCP tools and CLI...",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 5,
+   "url": "http://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
+   "canonical": "http://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
+   "source": "Google Workspace Updates",
+   "also": [],
+   "published": "2026-12-18T21:07:37.097000+00:00",
+   "score": 9.7
+  },
+  {
+   "headline": "UK mountains in the Grand Canyon",
+   "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would...",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 6,
+   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+   "canonical": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+   "source": "Simon Willison",
+   "also": [],
+   "published": "2026-12-17T22:32:19+00:00",
+   "score": 9.0
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 2,
+   "headline": "How we built Intelligent UI in ChatGPT",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 3,
+   "headline": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 4,
+   "headline": "More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 5,
+   "headline": "New Workspace MCP and CLI updates and Workspace Studio approval controls",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 6,
+   "headline": "UK mountains in the Grand Canyon",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 7,
+   "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "problems": [
+    "hype phrase: groundbreaking"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 8,
+   "headline": "Introducing EmbeddingGemma for Biomedicine",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 9,
+   "headline": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "quiet news period: widened the window to 96 hours",
+  "AI writing failed (groq: request failed (HTTP 400: Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.); gemini: no usable Gemini model (tried gemini-3.5-flash, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash; last error gemini-2.5-flash: request failed (Timeout: AI time budget used up))); used the extractive fallback"
+ ],
+ "agent": {
+  "items": [
+   {
+    "score": 32,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 5,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 1,
+    "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 32,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 5,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 2,
+    "headline": "How we built Intelligent UI in ChatGPT",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 3,
+    "headline": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent",
+    "article_note": "read",
+    "source": "Simon Willison"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 4,
+    "headline": "More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook",
+    "article_note": "page blocked (could not read (HTTPError: HTTP Error 429: Too Many Requests)); audited against the publisher's own feed text",
+    "source": "Google Workspace Updates"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 5,
+    "headline": "New Workspace MCP and CLI updates and Workspace Studio approval controls",
+    "article_note": "page blocked (could not read (HTTPError: HTTP Error 429: Too Many Requests)); audited against the publisher's own feed text",
+    "source": "Google Workspace Updates"
+   },
+   {
+    "score": 32,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 5,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 6,
+    "headline": "UK mountains in the Grand Canyon",
+    "article_note": "read",
+    "source": "Simon Willison"
+   }
+  ],
+  "score": 32,
+  "verdict": "skip today"
+ },
+ "created": "2026-12-20T14:41:32.732822+00:00"
+}
