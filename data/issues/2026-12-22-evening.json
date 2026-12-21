@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-22",
+ "edition": "evening",
+ "key": "2026-12-22-evening",
+ "format": "model",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "meta-models/Muse-Glimmer-1.5-30B",
+   "hook": "24,309 downloads in the last 30 days, and trending on Hugging Face right now: meta-models/Muse-Glimmer-1.5-30B.",
+   "points": [
+    "An image-text-to-text model, published on Hugging Face under the Apache-2.0 licence.",
+    "24,309 downloads in the last 30 days and 1,268 likes."
+   ],
+   "takeaway": "Trending means popular, not proven. Read the model card and the licence first.",
+   "ask": "Would you try it? What would you test it on?",
+   "summary": "An image-text-to-text model, published on Hugging Face under the Apache-2.0 licence. 24,309 downloads in the last 30 days and 1,268 likes.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "evidence_quote": "meta-models/Muse-Glimmer-1.5-30B | image-text-to-text | license:Apache-2.0",
+   "kind": "listing",
+   "mode": "data",
+   "published": "2026-12-10T21:32:05.000Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "licence stated (Apache-2.0)",
+    "24,309 downloads (last 30 days)",
+    "on the site's own trending list",
+    "not featured before"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot evening, 20:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-21T19:21:13.773127+00:00"
+}
