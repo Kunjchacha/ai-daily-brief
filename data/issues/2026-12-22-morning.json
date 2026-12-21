@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-22",
+ "edition": "morning",
+ "key": "2026-12-22-morning",
+ "format": "chart",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "Downloads in the last 30 days: the 8 models trending on Hugging Face",
+   "hook": "Qwen/Qwen4-35B-A3B has the most downloads in the last 30 days, 455,790, of the 8 models trending on Hugging Face.",
+   "points": [
+    "Trending is not the same as best. The chart compares the 8 models on today's trending list."
+   ],
+   "takeaway": "",
+   "ask": "What would you like us to chart next?",
+   "summary": "Trending is not the same as best. The chart compares the 8 models on today's trending list.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/models?sort=trending",
+   "evidence_quote": "",
+   "kind": "data",
+   "mode": "data",
+   "published": null,
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": "chart-models",
+   "take": "",
+   "checks": [
+    "every number comes straight from the Hugging Face API: Source: Hugging Face API, fetched 21 Dec 2026, 23:30 IST. Numbers change daily.",
+    "the headline is a template filled with those numbers, not written by an AI",
+    "the chart says what it does not show"
+   ],
+   "slides": [
+    {
+     "kicker": "Chart",
+     "title": "Downloads in the last 30 days: the 8 models trending on Hugging Face",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 664\" width=\"900\" height=\"664\" font-family=\"Helvetica Neue,Helvetica,Arial,sans-serif\"><text x=\"0\" y=\"38\" font-size=\"28\" fill=\"#E2E8F0\">deepseek-ai/DeepSeek-V4.1-Flash-1…</text><rect x=\"0\" y=\"50\" width=\"209\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"223\" y=\"75\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">134,345</text><text x=\"0\" y=\"130\" font-size=\"28\" fill=\"#E2E8F0\">mistralai/NemoChonk-Nano-95B-A7B-…</text><rect x=\"0\" y=\"142\" width=\"38\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"52\" y=\"167\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">24,547</text><text x=\"0\" y=\"222\" font-size=\"28\" fill=\"#E2E8F0\">meta-models/Muse-Glimmer-1.5-30B</text><rect x=\"0\" y=\"234\" width=\"37\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"51\" y=\"259\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">24,309</text><text x=\"0\" y=\"314\" font-size=\"28\" fill=\"#E2E8F0\">Qwen/Qwen4-35B-A3B</text><rect x=\"0\" y=\"326\" width=\"710\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"724\" y=\"351\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">455,790</text><text x=\"0\" y=\"406\" font-size=\"28\" fill=\"#E2E8F0\">mistralai/NemoChonk-Flash-422B-A2…</text><rect x=\"0\" y=\"418\" width=\"10\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"24\" y=\"443\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">6,537</text><text x=\"0\" y=\"498\" font-size=\"28\" fill=\"#E2E8F0\">nvidia/Nemotron-Labs-Cascade-3-30…</text><rect x=\"0\" y=\"510\" width=\"12\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"26\" y=\"535\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">7,907</text><text x=\"0\" y=\"590\" font-size=\"28\" fill=\"#E2E8F0\">LoyalAI/loyal-6gb</text><rect x=\"0\" y=\"602\" width=\"471\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"485\" y=\"627\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">302,373</text></svg>"
+    },
+    {
+     "kicker": "How to read it",
+     "title": "What it shows, and what it does not",
+     "compare": true,
+     "left": {
+      "head": "Shows",
+      "items": [
+       "The 8 models on Hugging Face's own trending list right now",
+       "Each model's downloads in the last 30 days, as Hugging Face counts them"
+      ]
+     },
+     "right": {
+      "head": "Does not show",
+      "items": [
+       "Quality: a download is not a review",
+       "Whether people kept using the model after downloading it"
+      ]
+     }
+    }
+   ],
+   "source_note": "Source: Hugging Face API, fetched 21 Dec 2026, 23:30 IST. Numbers change daily."
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-21T18:00:16.627359+00:00"
+}

@@ -1,0 +1,321 @@
+{
+ "date": "2026-12-21",
+ "edition": "evening",
+ "key": "2026-12-21-evening",
+ "status": "ready_for_review",
+ "mode": "extractive",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "Introducing OpenAI Voyager",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 1,
+   "url": "https://openai.com/index/voyager",
+   "canonical": "https://openai.com/index/voyager",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-21T14:00:00+00:00",
+   "score": 12.87
+  },
+  {
+   "headline": "GPT-Ada helps physicists make progress on decades-old problems",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 2,
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "canonical": "https://openai.com/index/gpt-ada-physics",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-21T06:00:00+00:00",
+   "score": 12.62
+  },
+  {
+   "headline": "Proton takes on Google Translate with a privacy-focused translation service",
+   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 3,
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "canonical": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+   "source": "TechCrunch",
+   "also": [],
+   "published": "2026-12-21T17:42:29+00:00",
+   "score": 8.99
+  },
+  {
+   "headline": "Highlights from Git 2.98",
+   "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 4,
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "canonical": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+   "source": "GitHub Blog AI and ML",
+   "also": [],
+   "published": "2026-12-21T17:30:16+00:00",
+   "score": 8.98
+  },
+  {
+   "headline": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 5,
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "canonical": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+   "source": "TechCrunch",
+   "also": [],
+   "published": "2026-12-21T17:00:00+00:00",
+   "score": 8.97
+  },
+  {
+   "headline": "These are the Copilot skills GitHub employees use every day",
+   "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 6,
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "canonical": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+   "source": "GitHub Blog AI and ML",
+   "also": [],
+   "published": "2026-12-21T16:00:00+00:00",
+   "score": 8.94
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "Introducing OpenAI Voyager",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 2,
+   "headline": "GPT-Ada helps physicists make progress on decades-old problems",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 3,
+   "headline": "Proton takes on Google Translate with a privacy-focused translation service",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 4,
+   "headline": "Highlights from Git 2.98",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 5,
+   "headline": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 6,
+   "headline": "These are the Copilot skills GitHub employees use every day",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 7,
+   "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 8,
+   "headline": "Instinct is the first AI agent given access to Amazon listings",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 9,
+   "headline": "Choose from 200+ regional voices for voiceovers in Google Vids",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "quiet news period: widened the window to 96 hours",
+  "AI writing failed (groq: request failed (HTTP 400: Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.); gemini: request failed (HTTP 400: Request contains an invalid argument.)); used the extractive fallback"
+ ],
+ "agent": {
+  "items": [
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 1,
+    "headline": "Introducing OpenAI Voyager",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 2,
+    "headline": "GPT-Ada helps physicists make progress on decades-old problems",
+    "article_note": "read",
+    "source": "OpenAI"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 3,
+    "headline": "Proton takes on Google Translate with a privacy-focused translation service",
+    "article_note": "read",
+    "source": "TechCrunch"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 4,
+    "headline": "Highlights from Git 2.98",
+    "article_note": "read",
+    "source": "GitHub Blog AI and ML"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 5,
+    "headline": "Earendil releases Pi Roam, an open-source agentic operating system",
+    "article_note": "read",
+    "source": "TechCrunch"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 6,
+    "headline": "These are the Copilot skills GitHub employees use every day",
+    "article_note": "read",
+    "source": "GitHub Blog AI and ML"
+   }
+  ],
+  "score": 37,
+  "verdict": "skip today"
+ },
+ "created": "2026-12-21T18:00:16.630428+00:00"
+}

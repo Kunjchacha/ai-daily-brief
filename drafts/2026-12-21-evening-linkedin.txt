@@ -1,0 +1,37 @@
+AI Daily Brief: Monday 21 December 2026 (Evening edition)
+
+6 AI developments worth your time today:
+
+1. Introducing OpenAI Voyager
+OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
+Why it matters: [ADD YOUR LINE]
+Source: https://openai.com/index/voyager
+
+2. GPT-Ada helps physicists make progress on decades-old problems
+In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
+Why it matters: [ADD YOUR LINE]
+Source: https://openai.com/index/gpt-ada-physics
+
+3. Proton takes on Google Translate with a privacy-focused translation service
+The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.
+Why it matters: [ADD YOUR LINE]
+Source: https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/
+
+4. Highlights from Git 2.98
+Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .
+Why it matters: [ADD YOUR LINE]
+Source: https://blog.github.com/open-source/git/highlights-from-git-2-98/
+
+5. Earendil releases Pi Roam, an open-source agentic operating system
+Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.
+Why it matters: [ADD YOUR LINE]
+Source: https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/
+
+6. These are the Copilot skills GitHub employees use every day
+Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .
+Why it matters: [ADD YOUR LINE]
+Source: https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/
+
+AI-assisted, source-checked.
+
+#AI #ArtificialIntelligence #AINews
