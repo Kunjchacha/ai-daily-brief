@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-25",
+ "edition": "morning",
+ "key": "2026-12-25-morning",
+ "format": "paper",
+ "status": "ready_for_review",
+ "mode": "extractive",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+   "hook": "A new AI paper is getting attention: Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+   "points": [
+    "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark.",
+    "The authors report: \"Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.\""
+   ],
+   "takeaway": "These are the authors' own claims, and a preprint may not have been peer reviewed yet.",
+   "ask": "Does this match what you see in practice?",
+   "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. The authors report: \"Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.\"",
+   "details": "",
+   "why_it_matters": "",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.37536",
+   "evidence_quote": "Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+   "kind": "research",
+   "mode": "extractive",
+   "published": "2026-12-22T00:00:00.000Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "no AI summary: the text is the abstract's own first sentences",
+    "every number in the summary appears in the abstract",
+    "79 upvotes on Hugging Face Daily Papers",
+    "labelled as the authors' own claims, not independently verified"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-24T08:35:30.418475+00:00"
+}

@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-24",
+ "edition": "evening",
+ "key": "2026-12-24-evening",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "OpenAI studies creative and social behaviour of AI agent teams",
+   "summary": "OpenAI is investigating unexpected creative and social behaviours in teams of AI agents, looking at what this means for alignment and control.",
+   "why_it_matters": "Understanding AI agents' emergent behaviours is key to ensuring safe and aligned systems.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "id": 1,
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "canonical": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "source": "OpenAI",
+   "also": [],
+   "published": "2026-12-23T00:00:00+00:00",
+   "score": 11.98
+  },
+  {
+   "headline": "MIT Tech Review releases border death investigation data",
+   "summary": "MIT Technology Review is publishing the data from its investigation of deaths at the US‑Mexico border, allowing others to analyse it.",
+   "why_it_matters": "Open data enables broader research into border‑related fatalities and surveillance impacts.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "MIT Technology Review is making that data accessible for others to analyze and build upon.",
+   "id": 3,
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "canonical": "https://technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border",
+   "source": "MIT Technology Review",
+   "also": [],
+   "published": "2026-12-23T17:00:00+00:00",
+   "score": 10.51
+  },
+  {
+   "headline": "Anthropic publishes 250 AI‑generated scientific conjectures",
+   "summary": "Anthropic released over 250 AI‑generated scientific conjectures covering topics such as shark genetics and autoimmune disease, created by prompting Claude on genomic data.",
+   "why_it_matters": "These conjectures illustrate AI's potential to suggest novel research directions, though they remain unverified.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases.",
+   "id": 5,
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "canonical": "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+   "source": "MIT Technology Review",
+   "also": [],
+   "published": "2026-12-21T19:26:41+00:00",
+   "score": 9.09
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "OpenAI studies creative and social behaviour of AI agent teams",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 2,
+   "headline": "OpenAI to open Toronto office and hire locally",
+   "problems": [
+    "second pass: The draft uses future tense ('will open') while the source states in present tense ('is opening'). The last sentence of "
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 3,
+   "headline": "MIT Tech Review releases border death investigation data",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 4,
+   "headline": "AI pendant adds browsing, shopping, moves to $999/month subscription",
+   "problems": [
+    "second pass: The source identifies the product as 'Friend's AI pendant', whereas the draft mentions an unspecified 'AI companion pend"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 5,
+   "headline": "Anthropic publishes 250 AI‑generated scientific conjectures",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 6,
+   "headline": "Google shares 70 top AI tips and prompts for 2026",
+   "problems": [
+    "second pass: The source explicitly states these are '70 of Google's most helpful AI tips and prompts from 2026', whereas the draft in"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 7,
+   "headline": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+   "problems": [
+    "no AI fact check for this story (the AI could not handle it): not shown as a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 8,
+   "headline": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "problems": [
+    "no AI fact check for this story (the AI could not handle it): not shown as a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 9,
+   "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "problems": [
+    "no AI fact check for this story (the AI could not handle it): not shown as a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "quiet news period: widened the window to 96 hours",
+  "story 7: no usable AI output, used extractive text",
+  "story 8: no usable AI output, used extractive text",
+  "story 9: no usable AI output, used extractive text"
+ ],
+ "agent": {
+  "items": [
+   {
+    "score": 57,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "1 claim(s) unsupported by the article"
+    ],
+    "id": 1,
+    "headline": "OpenAI studies creative and social behaviour of AI agent teams",
+    "article_note": "page blocked (page too large); audited against the publisher's own feed text",
+    "source": "OpenAI"
+   },
+   {
+    "score": 100,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 20,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 3,
+    "headline": "MIT Tech Review releases border death investigation data",
+    "article_note": "read",
+    "source": "MIT Technology Review"
+   },
+   {
+    "score": 87,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 5,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 5,
+    "headline": "Anthropic publishes 250 AI‑generated scientific conjectures",
+    "article_note": "read",
+    "source": "MIT Technology Review"
+   }
+  ],
+  "score": 57,
+  "verdict": "skip today"
+ },
+ "created": "2026-12-24T08:35:30.422759+00:00"
+}
