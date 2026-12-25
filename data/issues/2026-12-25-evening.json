@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-25",
+ "edition": "evening",
+ "key": "2026-12-25-evening",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "Johns Hopkins professor used Claude to organise conference",
+   "summary": "Louis Hyman, a history professor at Johns Hopkins University, used Anthropic's Claude software to organize a conference for more than 1,600 people.",
+   "why_it_matters": "AI software is being deployed to handle complex event management tasks.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI",
+   "id": 2,
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "canonical": "https://technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+   "source": "MIT Technology Review",
+   "also": [],
+   "published": "2026-12-24T10:00:00+00:00",
+   "score": 10.28
+  },
+  {
+   "headline": "Friend AI pendant adds web browsing and shopping for $999 monthly",
+   "summary": "Startup Friend has added web browsing and shopping capabilities to its AI companion pendant. The company is adopting a premium subscription model costing $999 per month.",
+   "why_it_matters": "The startup is moving to a high-cost monthly subscription model for hardware features.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "id": 4,
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "canonical": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+   "source": "TechCrunch",
+   "also": [
+    "The Verge"
+   ],
+   "published": "2026-12-22T21:13:30+00:00",
+   "score": 8.63
+  },
+  {
+   "headline": "Rabbit R1 updated with OS3 software overhaul",
+   "summary": "Rabbit has updated its R1 AI device with OS3, an operating system previously released on desktop platforms in September, aimed at improving the hardware.",
+   "why_it_matters": "The update brings desktop-tested software to Rabbit's dedicated AI device.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\"",
+   "id": 5,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "canonical": "https://theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "source": "The Verge",
+   "also": [],
+   "published": "2026-12-24T18:00:00+00:00",
+   "score": 8.53
+  },
+  {
+   "headline": "Google publishes list of 2026 AI tips and prompts",
+   "summary": "Google has published a collection of 70 AI tips and prompts for tools including Gemini, Gemini Notebook, AI Mode in Search, and Google Photos.",
+   "why_it_matters": "Google has shared official guidance for using its various AI tools.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "id": 7,
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "canonical": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+   "source": "Google AI Blog",
+   "also": [],
+   "published": "2026-12-21T16:00:00+00:00",
+   "score": 8.22
+  },
+  {
+   "headline": "Amazon Bedrock AgentCore adds third-party guardrails",
+   "summary": "Amazon Bedrock AgentCore now supports security checks from third-party providers. The system handles allow or deny policy decisions outside of the agent's code.",
+   "why_it_matters": "Developers can now integrate external security check providers into Amazon Bedrock agents.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts",
+   "id": 8,
+   "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "canonical": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+   "source": "AWS Machine Learning Blog",
+   "also": [],
+   "published": "2026-12-24T01:38:04+00:00",
+   "score": 8.02
+  },
+  {
+   "headline": "HPE builds multicloud cost tool using AWS Quick",
+   "summary": "Hewlett Packard Enterprise's FinOps team built an AI-powered semantic layer on AWS Quick. It allows staff to ask natural language questions to track AWS and other cloud costs.",
+   "why_it_matters": "HPE has automated its cloud financial queries using an AI interface on AWS.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick.",
+   "id": 9,
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "canonical": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
+   "source": "AWS Machine Learning Blog",
+   "also": [],
+   "published": "2026-12-23T23:54:25+00:00",
+   "score": 7.96
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "OpenAI to open Toronto office and hire locally",
+   "problems": [
+    "second pass: The draft specifies that the documents being reviewed are general 'documents', whereas the source explicitly states 'fin"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 2,
+   "headline": "Johns Hopkins professor used Claude to organise conference",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 3,
+   "headline": "Commentary published on OpenAI anti-capitalist poet agents",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'opinion')"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 4,
+   "headline": "Friend AI pendant adds web browsing and shopping for $999 monthly",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 5,
+   "headline": "Rabbit R1 updated with OS3 software overhaul",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 6,
+   "headline": "SpaceX plans to put data centres in orbit",
+   "problems": [
+    "second pass: The source cuts off after 'having recently received [...]', so the claim that SpaceX received an approval is not fully s"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 7,
+   "headline": "Google publishes list of 2026 AI tips and prompts",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 8,
+   "headline": "Amazon Bedrock AgentCore adds third-party guardrails",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 9,
+   "headline": "HPE builds multicloud cost tool using AWS Quick",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "quiet news period: widened the window to 96 hours"
+ ],
+ "agent": {
+  "items": [
+   {
+    "score": 92,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 2,
+    "headline": "Johns Hopkins professor used Claude to organise conference",
+    "article_note": "read",
+    "source": "MIT Technology Review"
+   },
+   {
+    "score": 67,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 12,
+     "fresh": 5,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 4,
+    "headline": "Friend AI pendant adds web browsing and shopping for $999 monthly",
+    "article_note": "read",
+    "source": "TechCrunch"
+   },
+   {
+    "score": 85,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "mentions September, before the story's date: check this is still news and not an old event"
+    ],
+    "id": 5,
+    "headline": "Rabbit R1 updated with OS3 software overhaul",
+    "article_note": "read",
+    "source": "The Verge"
+   },
+   {
+    "score": 69,
+    "grade": "A",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 29,
+     "source": 20,
+     "fresh": 5,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "1 claim(s) only partly supported"
+    ],
+    "id": 7,
+    "headline": "Google publishes list of 2026 AI tips and prompts",
+    "article_note": "read",
+    "source": "Google AI Blog"
+   },
+   {
+    "score": 92,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 8,
+    "headline": "Amazon Bedrock AgentCore adds third-party guardrails",
+    "article_note": "page blocked (page too large); audited against the publisher's own feed text",
+    "source": "AWS Machine Learning Blog"
+   },
+   {
+    "score": 92,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 9,
+    "headline": "HPE builds multicloud cost tool using AWS Quick",
+    "article_note": "page blocked (page too large); audited against the publisher's own feed text",
+    "source": "AWS Machine Learning Blog"
+   }
+  ],
+  "score": 67,
+  "verdict": "skip today"
+ },
+ "created": "2026-12-25T09:05:49.789358+00:00"
+}
