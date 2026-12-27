@@ -1,0 +1,15 @@
+6,585 GitHub stars in 11 days. What is lymvista/DeskDive?
+
+Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.
+
+Language: Rust. Licence: Apache-2.0. Created 11 days ago.
+
+Takeaway: Stars show popularity, not quality. Read the licence and the code before you rely on it.
+
+Would you run it? What would you check first?
+
+Source: https://github.com/lymvista/DeskDive
+
+AI Daily Brief · Open-source spotlight · AI-assisted, source-checked.
+
+#AI #OpenSource #GitHub
