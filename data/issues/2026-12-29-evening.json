@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-29",
+ "edition": "evening",
+ "key": "2026-12-29-evening",
+ "status": "ready_for_review",
+ "mode": "extractive",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "6 ways to stick to your 2027 resolutions with Search",
+   "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 1,
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "canonical": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+   "source": "Google AI Blog",
+   "also": [],
+   "published": "2026-12-28T16:00:00+00:00",
+   "score": 10.73
+  },
+  {
+   "headline": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedro",
+   "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and...",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 2,
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "canonical": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+   "source": "AWS Machine Learning Blog",
+   "also": [],
+   "published": "2026-12-28T18:05:17+00:00",
+   "score": 8.9
+  },
+  {
+   "headline": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control....",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 3,
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "canonical": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+   "source": "AWS Machine Learning Blog",
+   "also": [],
+   "published": "2026-12-28T17:08:11+00:00",
+   "score": 8.82
+  },
+  {
+   "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do...",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 5,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "canonical": "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "source": "The Verge",
+   "also": [],
+   "published": "2026-12-28T15:13:10+00:00",
+   "score": 8.66
+  },
+  {
+   "headline": "I’m ready to hand my inbox over to AI",
+   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 6,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "canonical": "https://theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "source": "The Verge",
+   "also": [],
+   "published": "2026-12-28T13:00:00+00:00",
+   "score": 8.48
+  },
+  {
+   "headline": "Endings and Beginnings",
+   "summary": "Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 7,
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "canonical": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+   "source": "Simon Willison",
+   "also": [],
+   "published": "2026-12-27T11:54:04+00:00",
+   "score": 8.39
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "6 ways to stick to your 2027 resolutions with Search",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 2,
+   "headline": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedro",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 3,
+   "headline": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 4,
+   "headline": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "problems": [
+    "hedged wording ('could'): not a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 5,
+   "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 6,
+   "headline": "I’m ready to hand my inbox over to AI",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 7,
+   "headline": "Endings and Beginnings",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 8,
+   "headline": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 9,
+   "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "problems": [
+    "hedged wording ('reportedly'): not a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "AI writing failed (groq: request failed (HTTP 400: Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.); gemini: no usable Gemini model (tried gemini-3.6-flash, gemini-3.5-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash; last error gemini-2.5-flash: request failed (Timeout: AI time budget used up))); used the extractive fallback"
+ ],
+ "agent": {
+  "items": [
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 1,
+    "headline": "6 ways to stick to your 2027 resolutions with Search",
+    "article_note": "read",
+    "source": "Google AI Blog"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 2,
+    "headline": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedro",
+    "article_note": "page blocked (page too large); audited against the publisher's own feed text",
+    "source": "AWS Machine Learning Blog"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 3,
+    "headline": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+    "article_note": "page blocked (page too large); audited against the publisher's own feed text",
+    "source": "AWS Machine Learning Blog"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 5,
+    "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "article_note": "read",
+    "source": "The Verge"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 6,
+    "headline": "I’m ready to hand my inbox over to AI",
+    "article_note": "read",
+    "source": "The Verge"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 7,
+    "headline": "Endings and Beginnings",
+    "article_note": "read",
+    "source": "Simon Willison"
+   }
+  ],
+  "score": 37,
+  "verdict": "skip today"
+ },
+ "created": "2026-12-28T19:16:23.488915+00:00"
+}

@@ -1,0 +1,37 @@
+AI Daily Brief: Tuesday 29 December 2026 (Evening edition)
+
+6 AI developments worth your time today:
+
+1. 6 ways to stick to your 2027 resolutions with Search
+See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.
+Why it matters: [ADD YOUR LINE]
+Source: https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/
+
+2. How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedro
+How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and...
+Why it matters: [ADD YOUR LINE]
+Source: https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/
+
+3. Introducing Amazon Bedrock Managed Agents for OpenAI (preview)
+Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control....
+Why it matters: [ADD YOUR LINE]
+Source: https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/
+
+4. Trump refuses to sign tougher AI export control bill — but will let it become law
+President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is "misguided" and will do...
+Why it matters: [ADD YOUR LINE]
+Source: https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+
+5. I’m ready to hand my inbox over to AI
+I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day.
+Why it matters: [ADD YOUR LINE]
+Source: https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents
+
+6. Endings and Beginnings
+Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.
+Why it matters: [ADD YOUR LINE]
+Source: https://simonwillison.net/2026/Dec/27/endings-and-beginnings/
+
+AI-assisted, source-checked.
+
+#AI #ArtificialIntelligence #AINews
