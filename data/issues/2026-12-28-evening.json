@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-28",
+ "edition": "evening",
+ "key": "2026-12-28-evening",
+ "format": "repo",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "Bndrwe/bob",
+   "hook": "4,474 GitHub stars in 9 days. What is Bndrwe/bob?",
+   "points": [
+    "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+    "Language: Python. Licence: MIT. Created 9 days ago."
+   ],
+   "takeaway": "Stars show popularity, not quality. Read the licence and the code before you rely on it.",
+   "ask": "Would you run it? What would you check first?",
+   "summary": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. Language: Python. Licence: MIT. Created 9 days ago.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "GitHub",
+   "url": "https://github.com/Bndrwe/bob",
+   "evidence_quote": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+   "kind": "listing",
+   "mode": "data",
+   "published": "2026-12-18T20:56:48Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "licence stated (MIT)",
+    "created 9 days ago, 4,474 stars",
+    "not featured before",
+    "description is the owner's own text, plain and not spam-listed"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot evening, 20:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-28T09:35:47.034247+00:00"
+}

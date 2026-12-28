@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-29",
+ "edition": "morning",
+ "key": "2026-12-29-morning",
+ "format": "chart",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "Stars on the newest AI repositories",
+   "hook": "walidboulanouar/freefall leads the newest AI repositories on GitHub with 45,774 stars in under two weeks.",
+   "points": [
+    "Popularity is not safety: read the licence and the code before you rely on a repository."
+   ],
+   "takeaway": "",
+   "ask": "What would you like us to chart next?",
+   "summary": "Popularity is not safety: read the licence and the code before you rely on a repository.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "GitHub",
+   "url": "https://github.com/topics/llm",
+   "evidence_quote": "",
+   "kind": "data",
+   "mode": "data",
+   "published": null,
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": "chart-repos",
+   "take": "",
+   "checks": [
+    "every number comes straight from the GitHub API: Source: GitHub search API, fetched 28 Dec 2026, 15:05 IST. Stars can be inflated.",
+    "the headline is a template filled with those numbers, not written by an AI",
+    "the chart says what it does not show"
+   ],
+   "slides": [
+    {
+     "kicker": "Chart",
+     "title": "Stars on the newest AI repositories",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 756\" width=\"900\" height=\"756\" font-family=\"Helvetica Neue,Helvetica,Arial,sans-serif\"><text x=\"0\" y=\"38\" font-size=\"28\" fill=\"#E2E8F0\">walidboulanouar/freefall</text><rect x=\"0\" y=\"50\" width=\"710\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"724\" y=\"75\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">45,774</text><text x=\"0\" y=\"130\" font-size=\"28\" fill=\"#E2E8F0\">Bndrwe/bob</text><rect x=\"0\" y=\"142\" width=\"69\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"83\" y=\"167\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">4,474</text><text x=\"0\" y=\"222\" font-size=\"28\" fill=\"#E2E8F0\">Sudhendra/pretrain-index</text><rect x=\"0\" y=\"234\" width=\"28\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"42\" y=\"259\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">1,826</text><text x=\"0\" y=\"314\" font-size=\"28\" fill=\"#E2E8F0\">pingdotgg/t3os</text><rect x=\"0\" y=\"326\" width=\"26\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"40\" y=\"351\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">1,687</text><text x=\"0\" y=\"406\" font-size=\"28\" fill=\"#E2E8F0\">thom-heinrich/piratecontextprotoc…</text><rect x=\"0\" y=\"418\" width=\"19\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"33\" y=\"443\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">1,231</text><text x=\"0\" y=\"498\" font-size=\"28\" fill=\"#E2E8F0\">erfanzar/inferrax</text><rect x=\"0\" y=\"510\" width=\"15\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"29\" y=\"535\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">1,006</text><text x=\"0\" y=\"590\" font-size=\"28\" fill=\"#E2E8F0\">khang99kl/orca</text><rect x=\"0\" y=\"602\" width=\"9\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"23\" y=\"627\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">585</text><text x=\"0\" y=\"682\" font-size=\"28\" fill=\"#E2E8F0\">AlibabaResearch/SparkDiffusion</text><rect x=\"0\" y=\"694\" width=\"8\" height=\"30\" rx=\"6\" fill=\"#FBBF24\"/><text x=\"22\" y=\"719\" font-size=\"28\" font-weight=\"700\" fill=\"#E2E8F0\">552</text></svg>"
+    },
+    {
+     "kicker": "How to read it",
+     "title": "What it shows, and what it does not",
+     "compare": true,
+     "left": {
+      "head": "Shows",
+      "items": [
+       "Repositories created in the last 14 days under AI-related GitHub topics",
+       "Their current star counts"
+      ]
+     },
+     "right": {
+      "head": "Does not show",
+      "items": [
+       "Quality or safety: stars show interest, not code review",
+       "Repositories without these topics, or older ones"
+      ]
+     }
+    }
+   ],
+   "source_note": "Source: GitHub search API, fetched 28 Dec 2026, 15:05 IST. Stars can be inflated."
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-28T09:35:47.034247+00:00"
+}
