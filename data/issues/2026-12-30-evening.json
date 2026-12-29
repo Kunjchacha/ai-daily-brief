@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-30",
+ "edition": "evening",
+ "key": "2026-12-30-evening",
+ "status": "ready_for_review",
+ "mode": "extractive",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "60 of our biggest announcements in 2026",
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 1,
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "canonical": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+   "source": "Google AI Blog",
+   "also": [],
+   "published": "2026-12-29T15:00:00+00:00",
+   "score": 10.67
+  },
+  {
+   "headline": "Reuse Layer: What compounds when AI engineers leave the room",
+   "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and...",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 2,
+   "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+   "canonical": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
+   "source": "AWS Machine Learning Blog",
+   "also": [],
+   "published": "2026-12-29T16:52:04+00:00",
+   "score": 8.82
+  },
+  {
+   "headline": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using...",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 3,
+   "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "canonical": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore",
+   "source": "AWS Machine Learning Blog",
+   "also": [],
+   "published": "2026-12-29T16:50:05+00:00",
+   "score": 8.82
+  },
+  {
+   "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 4,
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "canonical": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+   "source": "TechCrunch",
+   "also": [],
+   "published": "2026-12-29T16:05:00+00:00",
+   "score": 8.76
+  },
+  {
+   "headline": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared...",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 5,
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "canonical": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+   "source": "GitHub Blog AI and ML",
+   "also": [],
+   "published": "2026-12-29T16:00:00+00:00",
+   "score": 8.75
+  },
+  {
+   "headline": "Claude’s office suite is a logical step toward workplace slopification",
+   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
+   "why_it_matters": "",
+   "mode": "extractive",
+   "needs_human_line": true,
+   "kind": "unchecked",
+   "evidence_quote": "",
+   "id": 8,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "canonical": "https://theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "source": "The Verge",
+   "also": [],
+   "published": "2026-12-29T13:00:00+00:00",
+   "score": 8.5
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "60 of our biggest announcements in 2026",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 2,
+   "headline": "Reuse Layer: What compounds when AI engineers leave the room",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 3,
+   "headline": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 4,
+   "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 5,
+   "headline": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 6,
+   "headline": "AI will get cheaper to use, and pricier to build, in 2027",
+   "problems": [
+    "hedged wording ('predict'): not a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 7,
+   "headline": "PlayStation has been training AI on your personal data for months",
+   "problems": [
+    "hedged wording ('may'): not a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 8,
+   "headline": "Claude’s office suite is a logical step toward workplace slopification",
+   "problems": [],
+   "warnings": [
+    "written without AI: nothing here confirms this is a fact and not a rumour, so check the source yourself"
+   ],
+   "status": "kept"
+  },
+  {
+   "id": 9,
+   "headline": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "problems": [
+    "hedged wording ('could'): not a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "AI writing failed (groq: request failed (HTTP 400: Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.); gemini: no usable Gemini model (tried gemini-3.6-flash, gemini-3.5-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash; last error gemini-2.5-flash: request failed (Timeout: AI time budget used up))); used the extractive fallback"
+ ],
+ "agent": {
+  "items": [
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 1,
+    "headline": "60 of our biggest announcements in 2026",
+    "article_note": "read",
+    "source": "Google AI Blog"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 2,
+    "headline": "Reuse Layer: What compounds when AI engineers leave the room",
+    "article_note": "page blocked (page too large); audited against the publisher's own feed text",
+    "source": "AWS Machine Learning Blog"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 3,
+    "headline": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+    "article_note": "page blocked (page too large); audited against the publisher's own feed text",
+    "source": "AWS Machine Learning Blog"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 4,
+    "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "article_note": "read",
+    "source": "TechCrunch"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 5,
+    "headline": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "article_note": "read",
+    "source": "GitHub Blog AI and ML"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "no claim-by-claim audit available"
+    ],
+    "id": 8,
+    "headline": "Claude’s office suite is a logical step toward workplace slopification",
+    "article_note": "read",
+    "source": "The Verge"
+   }
+  ],
+  "score": 37,
+  "verdict": "skip today"
+ },
+ "created": "2026-12-29T19:00:42.678396+00:00"
+}
