@@ -1,0 +1,48 @@
+{
+ "date": "2027-01-01",
+ "edition": "morning",
+ "key": "2027-01-01-morning",
+ "format": "paper",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+   "hook": "A new AI paper is getting attention: YiMu: Direct Your Avatar in Real Time with Versatile Control",
+   "points": [
+    "The authors introduce YiMu, a family of models for interactive video generation, with YiMu v1 capable of real‑time audiovisual avatar generation from a reference image, voice reference, and text instructions. They report that YiMu v1 achieves competitive visual quality, audiovisual synchronization, and instruction following while streaming 768p video at 24 fps with a TTFT of 900 ms.",
+    "The authors report: \"Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following.\""
+   ],
+   "takeaway": "These are the authors' own claims, and a preprint may not have been peer reviewed yet.",
+   "ask": "Does this match what you see in practice?",
+   "summary": "The authors introduce YiMu, a family of models for interactive video generation, with YiMu v1 capable of real‑time audiovisual avatar generation from a reference image, voice reference, and text instructions. They report that YiMu v1 achieves competitive visual quality, audiovisual synchronization, and instruction following while streaming 768p video at 24 fps with a TTFT of 900 ms. The authors report: \"Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following.\"",
+   "details": "",
+   "why_it_matters": "",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.45409",
+   "evidence_quote": "Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following.",
+   "kind": "research",
+   "mode": "llm",
+   "published": "2026-12-28T00:00:00.000Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "summary checked against the abstract: the quote below is a word-for-word match",
+    "every number in the summary appears in the abstract",
+    "86 upvotes on Hugging Face Daily Papers",
+    "labelled as the authors' own claims, not independently verified"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot morning, 08:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-30T18:39:32.457189+00:00"
+}

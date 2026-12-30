@@ -1,0 +1,15 @@
+A new AI paper is getting attention: YiMu: Direct Your Avatar in Real Time with Versatile Control
+
+The authors introduce YiMu, a family of models for interactive video generation, with YiMu v1 capable of real‑time audiovisual avatar generation from a reference image, voice reference, and text instructions. They report that YiMu v1 achieves competitive visual quality, audiovisual synchronization, and instruction following while streaming 768p video at 24 fps with a TTFT of 900 ms.
+
+The authors report: "Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following."
+
+Takeaway: These are the authors' own claims, and a preprint may not have been peer reviewed yet.
+
+Does this match what you see in practice?
+
+Source: https://arxiv.org/abs/2612.45409
+
+AI Daily Brief · Research in plain English · AI-assisted, source-checked.
+
+#AI #Research #MachineLearning

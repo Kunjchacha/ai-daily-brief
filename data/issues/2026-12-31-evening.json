@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-31",
+ "edition": "evening",
+ "key": "2026-12-31-evening",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "Dropbox automates product launch process using AWS Quick",
+   "summary": "Dropbox has implemented the Launch Readiness Content Orchestration Platform, built on AWS Quick Flows and Knowledge Bases. The system replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from over 20 systems.",
+   "why_it_matters": "The new pipeline allows non-technical teams at Dropbox to automate launch materials across multiple systems.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Dropbox transforms product launch process with AWS Quick",
+   "id": 2,
+   "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+   "canonical": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
+   "source": "AWS Machine Learning Blog",
+   "also": [],
+   "published": "2026-12-30T16:32:47+00:00",
+   "score": 8.93
+  },
+  {
+   "headline": "AWS Quick User Group holds inaugural meetup in Bengaluru",
+   "summary": "The first AWS Quick User Group meetup in India and the APAC region took place in Bengaluru on 13 October 2026. Ninety-nine attendees used the platform to build working applications in a single afternoon.",
+   "why_it_matters": "The event marked the expansion of AWS Quick developer meetups into the APAC region.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026.",
+   "id": 3,
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+   "canonical": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru",
+   "source": "AWS Machine Learning Blog",
+   "also": [],
+   "published": "2026-12-30T16:30:52+00:00",
+   "score": 8.93
+  },
+  {
+   "headline": "GitHub publishes list of top 2026 blog posts on AI agents",
+   "summary": "GitHub has highlighted its most popular blog posts of 2026. The selected articles focus on building with AI coding agents, automation, and Git mechanics.",
+   "why_it_matters": "The compilation reflects reader focus on automated development workflows and coding agents over the past year.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.",
+   "id": 4,
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "canonical": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+   "source": "GitHub Blog AI and ML",
+   "also": [],
+   "published": "2026-12-30T16:00:00+00:00",
+   "score": 8.92
+  },
+  {
+   "headline": "TechCrunch presents summary of 2026 exclusive reports",
+   "summary": "TechCrunch published a retrospective list of its notable investigative reports from 2026. The selected stories covered topics including cybersecurity, defense, AI, autonomous vehicles, venture capital, and climate tech.",
+   "why_it_matters": "The article highlights key areas of tech journalism focus across the past year.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "id": 8,
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "canonical": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+   "source": "TechCrunch",
+   "also": [],
+   "published": "2026-12-29T23:23:56+00:00",
+   "score": 8.4
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "Personal workflow uses OpenAI Skydive for 3D printing control",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'opinion')",
+    "names not in source: Simon, Willison"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 2,
+   "headline": "Dropbox automates product launch process using AWS Quick",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 3,
+   "headline": "AWS Quick User Group holds inaugural meetup in Bengaluru",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 4,
+   "headline": "GitHub publishes list of top 2026 blog posts on AI agents",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 5,
+   "headline": "FBI investigates reported code theft from Google Gemini AI models",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'rumour')",
+    "hedged wording ('reportedly'): not a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 6,
+   "headline": "Media retrospective reviews 2026 AI security disclosures",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'opinion')"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 7,
+   "headline": "Developer reflects on how coding agents alter technical debt",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'opinion')"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 8,
+   "headline": "TechCrunch presents summary of 2026 exclusive reports",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 9,
+   "headline": "Investors and founders project changing AI cost structures for 2027",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'rumour')",
+    "hedged wording ('predictions'): not a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "quiet news period: widened the window to 96 hours"
+ ],
+ "agent": {
+  "items": [
+   {
+    "score": 92,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 2,
+    "headline": "Dropbox automates product launch process using AWS Quick",
+    "article_note": "page blocked (page too large); audited against the publisher's own feed text",
+    "source": "AWS Machine Learning Blog"
+   },
+   {
+    "score": 85,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 29,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "mentions October, before the story's date: check this is still news and not an old event",
+     "1 claim(s) only partly supported"
+    ],
+    "id": 3,
+    "headline": "AWS Quick User Group holds inaugural meetup in Bengaluru",
+    "article_note": "page blocked (page too large); audited against the publisher's own feed text",
+    "source": "AWS Machine Learning Blog"
+   },
+   {
+    "score": 92,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 4,
+    "headline": "GitHub publishes list of top 2026 blog posts on AI agents",
+    "article_note": "read",
+    "source": "GitHub Blog AI and ML"
+   },
+   {
+    "score": 72,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article"
+    ],
+    "id": 8,
+    "headline": "TechCrunch presents summary of 2026 exclusive reports",
+    "article_note": "read",
+    "source": "TechCrunch"
+   }
+  ],
+  "score": 72,
+  "verdict": "review carefully"
+ },
+ "created": "2026-12-30T18:39:32.462340+00:00"
+}
