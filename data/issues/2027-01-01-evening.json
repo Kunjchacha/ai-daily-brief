@@ -1,0 +1,48 @@
+{
+ "date": "2027-01-01",
+ "edition": "evening",
+ "key": "2027-01-01-evening",
+ "format": "repo",
+ "status": "ready_for_review",
+ "mode": "data",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "id": 1,
+   "headline": "context-dot-dev/blood-browser",
+   "hook": "5,834 GitHub stars in 5 days. What is context-dot-dev/blood-browser?",
+   "points": [
+    "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "Language: JavaScript. Licence: MIT. Created 5 days ago."
+   ],
+   "takeaway": "Stars show popularity, not quality. Read the licence and the code before you rely on it.",
+   "ask": "Would you run it? What would you check first?",
+   "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file Language: JavaScript. Licence: MIT. Created 5 days ago.",
+   "details": "",
+   "why_it_matters": "",
+   "source": "GitHub",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "evidence_quote": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "kind": "listing",
+   "mode": "data",
+   "published": "2026-12-25T22:36:33Z",
+   "score": 0,
+   "needs_human_line": false,
+   "bank_id": null,
+   "take": "",
+   "checks": [
+    "licence stated (MIT)",
+    "created 5 days ago, 5,834 stars",
+    "not featured before",
+    "description is the owner's own text, plain and not spam-listed"
+   ]
+  }
+ ],
+ "report": [],
+ "errors": [],
+ "notes": [
+  "slot evening, 20:00 IST"
+ ],
+ "agent": null,
+ "created": "2026-12-31T18:56:14.151468+00:00"
+}

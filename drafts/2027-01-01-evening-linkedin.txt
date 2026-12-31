@@ -1,0 +1,15 @@
+5,834 GitHub stars in 5 days. What is context-dot-dev/blood-browser?
+
+A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+
+Language: JavaScript. Licence: MIT. Created 5 days ago.
+
+Takeaway: Stars show popularity, not quality. Read the licence and the code before you rely on it.
+
+Would you run it? What would you check first?
+
+Source: https://github.com/context-dot-dev/blood-browser
+
+AI Daily Brief · Open-source spotlight · AI-assisted, source-checked.
+
+#AI #OpenSource #GitHub
