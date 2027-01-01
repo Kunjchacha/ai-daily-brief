@@ -1,0 +1,195 @@
+{
+ "date": "2027-01-02",
+ "edition": "evening",
+ "key": "2027-01-02-evening",
+ "status": "ready_for_review",
+ "mode": "llm",
+ "brand": "AI Daily Brief",
+ "items": [
+  {
+   "headline": "Anthropic admits unintentional data sharing with Sift",
+   "summary": "Anthropic revealed it unintentionally sent Claude chat titles and location data to fraud‑prevention platform Sift for over two years.",
+   "why_it_matters": "The disclosure highlights privacy risks in AI data handling.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "announced",
+   "evidence_quote": "Anthropic said it \\\"unintentionally\\\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+   "id": 4,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "canonical": "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source": "The Verge",
+   "also": [],
+   "published": "2027-01-01T16:56:47+00:00",
+   "score": 8.94
+  },
+  {
+   "headline": "New 2027 tech laws target AI, social media, and energy use",
+   "summary": "Several states have introduced rules aimed at limiting mental‑health harms, energy costs, and undisclosed AI deepfakes, including bans on algorithmic feeds for children.",
+   "why_it_matters": "These regulations could shape how AI services are deployed to the public.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "new rules meant to limit online mental health hazards",
+   "id": 5,
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "canonical": "https://theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "source": "The Verge",
+   "also": [],
+   "published": "2027-01-01T13:00:00+00:00",
+   "score": 8.81
+  },
+  {
+   "headline": "AI graveyard: notable projects that failed or stalled",
+   "summary": "The piece reviews past AI efforts such as Apple's delayed Siri and OpenAI's troubled super‑app launch that did not meet expectations.",
+   "why_it_matters": "Understanding past failures can inform future AI development strategies.",
+   "mode": "llm",
+   "needs_human_line": false,
+   "kind": "reported",
+   "evidence_quote": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \\\"super app\\\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "id": 6,
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "canonical": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+   "source": "TechCrunch",
+   "also": [],
+   "published": "2026-12-31T18:30:00+00:00",
+   "score": 8.24
+  }
+ ],
+ "report": [
+  {
+   "id": 1,
+   "headline": "SpaceX Super Intelligence announces Grok 5 model",
+   "problems": [
+    "second pass: The source mentions training over 220,000 NVIDIA GPUs, but does not state it was trained over 11 days. The draft also co"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 2,
+   "headline": "Tips for regaining control of your social‑media feed",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'opinion')"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 3,
+   "headline": "OpenAI Skydive enables voice‑controlled 3D printing on Mac",
+   "problems": [
+    "not a confirmed fact (writer classed it as 'opinion')"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 4,
+   "headline": "Anthropic admits unintentional data sharing with Sift",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 5,
+   "headline": "New 2027 tech laws target AI, social media, and energy use",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 6,
+   "headline": "AI graveyard: notable projects that failed or stalled",
+   "problems": [],
+   "warnings": [],
+   "status": "kept"
+  },
+  {
+   "id": 7,
+   "headline": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on yo",
+   "problems": [
+    "no AI fact check for this story (the AI could not handle it): not shown as a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  },
+  {
+   "id": 8,
+   "headline": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+   "problems": [
+    "no AI fact check for this story (the AI could not handle it): not shown as a confirmed fact"
+   ],
+   "warnings": [],
+   "status": "dropped"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "quiet news period: widened the window to 96 hours",
+  "story 7: no usable AI output, used extractive text",
+  "story 8: no usable AI output, used extractive text"
+ ],
+ "agent": {
+  "items": [
+   {
+    "score": 92,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [],
+    "id": 4,
+    "headline": "Anthropic admits unintentional data sharing with Sift",
+    "article_note": "read",
+    "source": "The Verge"
+   },
+   {
+    "score": 70,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 20,
+     "claims": 35,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 0
+    },
+    "reasons": [
+     "hedged wording"
+    ],
+    "id": 5,
+    "headline": "New 2027 tech laws target AI, social media, and energy use",
+    "article_note": "read",
+    "source": "The Verge"
+   },
+   {
+    "score": 37,
+    "grade": "B",
+    "checks": {
+     "readable": 10,
+     "quote": 0,
+     "claims": 0,
+     "source": 12,
+     "fresh": 10,
+     "hedge_free": 5
+    },
+    "reasons": [
+     "evidence quote not found in the full article",
+     "1 claim(s) unsupported by the article"
+    ],
+    "id": 6,
+    "headline": "AI graveyard: notable projects that failed or stalled",
+    "article_note": "read",
+    "source": "TechCrunch"
+   }
+  ],
+  "score": 37,
+  "verdict": "skip today"
+ },
+ "created": "2027-01-01T18:58:38.644022+00:00"
+}

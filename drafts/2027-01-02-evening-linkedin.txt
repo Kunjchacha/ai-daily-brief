@@ -1,0 +1,22 @@
+AI Daily Brief: Saturday 2 January 2027 (Evening edition)
+
+3 AI developments worth your time today:
+
+1. Anthropic admits unintentional data sharing with Sift
+Anthropic revealed it unintentionally sent Claude chat titles and location data to fraud‑prevention platform Sift for over two years.
+Why it matters: The disclosure highlights privacy risks in AI data handling.
+Source: https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
+
+2. New 2027 tech laws target AI, social media, and energy use
+Several states have introduced rules aimed at limiting mental‑health harms, energy costs, and undisclosed AI deepfakes, including bans on algorithmic feeds for children.
+Why it matters: These regulations could shape how AI services are deployed to the public.
+Source: https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
+
+3. AI graveyard: notable projects that failed or stalled
+The piece reviews past AI efforts such as Apple's delayed Siri and OpenAI's troubled super‑app launch that did not meet expectations.
+Why it matters: Understanding past failures can inform future AI development strategies.
+Source: https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
+
+AI-assisted, source-checked.
+
+#AI #ArtificialIntelligence #AINews
